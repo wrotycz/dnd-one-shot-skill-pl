@@ -1,0 +1,12 @@
+{
+  "title": "Latarnia na Solnej Mieliźnie",
+  "subtitle": "Morska groza o długu, przypływie i głosie, który brzmi jak rodzina.",
+  "html": "przygoda.html",
+  "output": "przygoda.pdf",
+  "map_manifest": "mapy.json",
+  "map_output": "mapy.pdf",
+  "pregens": "karty/pregens.json",
+  "bookmarks": "bookmarks.json",
+  "skip_maps": false,
+  "skip_sheets": false
+}

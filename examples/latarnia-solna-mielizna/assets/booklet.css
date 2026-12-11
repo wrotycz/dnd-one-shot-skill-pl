@@ -1,0 +1,935 @@
+/* ============================================================
+   D&D 5e (2014) — szablon jednostrzału
+   Format: A4, styl oficjalnych modułów, druk przyjazny tuszu.
+   Fonty: Cinzel (display), EB Garamond (tekst), Alegreya Sans (UI).
+   ============================================================ */
+
+@font-face {
+  font-family: "Cinzel";
+  src: url("fonts/Cinzel.ttf") format("truetype");
+  font-weight: 400 900;
+  font-display: block;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/EBGaramond.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/EBGaramond-Italic.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: block;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+
+:root {
+  --ink: #23180f;
+  --ink-soft: #4b3826;
+  --muted: #6b5744;
+  --paper: #ffffff;
+  --paper-light: #ffffff;
+  --paper-dark: #f6f3ec;
+  --rule: #d9c8ab;
+  --red: #7b1f1f;
+  --red-dark: #511313;
+  --gold: #b0813a;
+  --gold-soft: #d9b877;
+  --teal: #2f5a57;
+  --blue: #345d7a;
+  --green: #4c6b45;
+}
+
+@page {
+  size: A4;
+  margin: 15mm 14mm 17mm 14mm;
+}
+@page cover {
+  size: A4;
+  margin: 0;
+}
+@page full {
+  size: A4;
+  margin: 0;
+}
+@page landscape {
+  size: A4 landscape;
+  margin: 0;
+}
+
+html {
+  background: #ffffff;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 10.4pt;
+  line-height: 1.4;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- Typografia ---------- */
+h1, h2, h3, h4, h5 {
+  font-family: "Cinzel", Georgia, serif;
+  color: var(--red-dark);
+  font-weight: 700;
+  line-height: 1.12;
+  margin: 0 0 3mm;
+  break-after: avoid;
+}
+h1 { font-size: 25pt; letter-spacing: 0.01em; }
+h2 { font-size: 15.5pt; border-bottom: 1.2pt solid var(--gold); padding-bottom: 1.3mm; }
+h3 { font-size: 11.5pt; color: var(--ink-soft); }
+h4 {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8.4pt;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--red);
+  margin: 0 0 1.5mm;
+}
+h5 {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 9pt;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  margin: 0 0 1mm;
+}
+p {
+  margin: 0 0 2.4mm;
+  text-align: justify;
+  hyphens: auto;
+  orphans: 2;
+  widows: 2;
+}
+em { color: var(--ink-soft); }
+strong { color: var(--red-dark); }
+a { color: var(--teal); text-decoration: none; }
+small, .small {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8pt;
+  color: var(--muted);
+}
+.kicker {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.8pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 0 0 1.5mm;
+}
+.lede {
+  font-size: 12pt;
+  font-style: italic;
+  text-align: left;
+  color: var(--ink-soft);
+  margin-bottom: 4mm;
+}
+.dropcap::first-letter {
+  font-family: "Cinzel", Georgia, serif;
+  float: left;
+  font-size: 30pt;
+  line-height: 0.78;
+  padding: 1mm 1.6mm 0 0;
+  color: var(--red);
+}
+.center { text-align: center; }
+.no-justify { text-align: left; }
+.muted { color: var(--muted); }
+.red { color: var(--red); }
+.gold { color: var(--gold); }
+.nowrap { white-space: nowrap; }
+.keep { break-inside: avoid; }
+.page-break { break-before: page; }
+.column-break { break-before: column; }
+
+/* ---------- Kolumny ---------- */
+.columns {
+  column-count: 2;
+  column-gap: 8mm;
+  column-rule: 0.4pt solid var(--rule);
+}
+.columns > * { break-inside: auto; }
+.columns h2, .columns h3 { break-after: avoid; }
+.columns .keep { break-inside: avoid; }
+.wide { column-span: all; }
+
+/* ---------- Okładka ---------- */
+.cover {
+  page: cover;
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  color: var(--ink);
+  break-after: page;
+}
+.cover .frame {
+  position: absolute;
+  inset: 9mm;
+  border: 0.8pt solid var(--gold);
+  pointer-events: none;
+}
+.cover .frame::before,
+.cover .frame::after {
+  content: "";
+  position: absolute;
+  width: 18mm;
+  height: 18mm;
+  border: 0.8pt solid var(--gold);
+}
+.cover .frame::before { top: -1.2mm; left: -1.2mm; border-right: 0; border-bottom: 0; }
+.cover .frame::after { bottom: -1.2mm; right: -1.2mm; border-left: 0; border-top: 0; }
+.cover .content {
+  position: absolute;
+  left: 22mm;
+  right: 22mm;
+  top: 44mm;
+  z-index: 2;
+}
+.cover .kicker {
+  color: var(--red);
+  font-size: 8.6pt;
+  letter-spacing: 0.24em;
+}
+.cover h1 {
+  color: var(--red-dark);
+  font-size: 39pt;
+  line-height: 1.02;
+  margin: 7mm 0 6mm;
+}
+.cover .subtitle {
+  font-size: 15pt;
+  font-style: italic;
+  color: var(--ink-soft);
+  max-width: 145mm;
+  line-height: 1.3;
+  text-align: left;
+}
+.cover .rule {
+  width: 42mm;
+  height: 1.2pt;
+  background: var(--gold);
+  margin: 7mm 0;
+}
+.cover .pitch {
+  font-size: 10.8pt;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 130mm;
+  text-align: left;
+}
+.cover .meta {
+  position: absolute;
+  left: 22mm;
+  right: 22mm;
+  bottom: 27mm;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5mm;
+  z-index: 2;
+}
+.cover .meta div {
+  border-top: 1pt solid var(--gold);
+  padding-top: 2.2mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.cover .meta b {
+  display: block;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 12pt;
+  letter-spacing: 0.02em;
+  color: var(--red-dark);
+  margin-top: 1mm;
+  text-transform: none;
+}
+.cover .badge {
+  position: absolute;
+  right: 22mm;
+  top: 30mm;
+  width: 34mm;
+  height: 34mm;
+  border: 1pt solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+  line-height: 1.5;
+  z-index: 2;
+}
+.cover-art {
+  position: absolute;
+  right: -38mm;
+  bottom: -26mm;
+  width: 165mm;
+  opacity: 0.16;
+  z-index: 1;
+}
+.cover .footer-note {
+  position: absolute;
+  left: 22mm;
+  right: 22mm;
+  bottom: 12mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 6.8pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 2;
+}
+
+/* ---------- Strona tytułowa / frontmatter ---------- */
+.frontmatter {
+  break-after: page;
+  padding-top: 8mm;
+}
+.frontmatter h1 {
+  font-size: 30pt;
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: 2mm;
+}
+.title-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2mm 7mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 9pt;
+  color: var(--muted);
+  border-top: 1pt solid var(--gold);
+  border-bottom: 1pt solid var(--gold);
+  padding: 2.5mm 0;
+  margin: 5mm 0 6mm;
+}
+.title-meta b { color: var(--red-dark); font-weight: 700; }
+.title-logline {
+  font-size: 12pt;
+  font-style: italic;
+  color: var(--ink-soft);
+  max-width: 145mm;
+  margin: 0 0 6mm;
+  text-align: left;
+}
+.title-note {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8.4pt;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 150mm;
+}
+.title-note b { color: var(--ink-soft); }
+.frontmatter .toc {
+  max-width: 130mm;
+  margin-top: 8mm;
+}
+.frontmatter .colophon {
+  margin-top: 12mm;
+}
+.product-line {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.6pt;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 2mm;
+}
+.credits {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8pt;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.credits b { color: var(--ink-soft); }
+
+/* ---------- Pasek części ---------- */
+.part-banner {
+  background: #ffffff;
+  color: var(--ink);
+  padding: 3.5mm 0 3.5mm;
+  margin: 0 0 5mm;
+  border-top: 2.5pt solid var(--red);
+  border-bottom: 1pt solid var(--gold);
+  break-inside: avoid;
+}
+.part-banner .part-number {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.8pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.part-banner h2 {
+  color: var(--red-dark);
+  border: 0;
+  padding: 0;
+  margin: 1mm 0 0;
+  font-size: 18pt;
+}
+.part-banner p {
+  color: var(--muted);
+  margin: 1.5mm 0 0;
+  font-size: 9.5pt;
+  text-align: left;
+}
+
+/* ---------- Boxes ---------- */
+.read-aloud {
+  background: #ffffff;
+  border-left: 3.5pt solid var(--gold);
+  border-top: 0.5pt solid var(--rule);
+  border-bottom: 0.5pt solid var(--rule);
+  padding: 3.2mm 4mm;
+  margin: 0 0 3.8mm;
+  font-style: italic;
+  color: var(--ink-soft);
+  break-inside: avoid;
+}
+.read-aloud p:last-child { margin-bottom: 0; }
+.read-aloud::before {
+  content: "CZYTAJ NA GŁOS";
+  display: block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-style: normal;
+  font-size: 6.8pt;
+  letter-spacing: 0.16em;
+  color: var(--red);
+  margin-bottom: 1.2mm;
+}
+.dm-note {
+  background: #ffffff;
+  border: 0.6pt solid #c9b28b;
+  padding: 3mm 3.5mm;
+  margin: 3.5mm 0 3.8mm;
+  font-size: 9.1pt;
+  break-inside: avoid;
+}
+.dm-note::before {
+  content: "WSKAZÓWKA DLA DM";
+  display: block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 6.8pt;
+  letter-spacing: 0.15em;
+  color: var(--red);
+  margin-bottom: 1.2mm;
+}
+.scaling {
+  background: #ffffff;
+  border-left: 3pt solid var(--teal);
+  padding: 2.8mm 3.5mm;
+  margin: 3.5mm 0 3.5mm;
+  font-size: 8.9pt;
+  break-inside: avoid;
+}
+.scaling::before {
+  content: "SKALOWANIE";
+  display: block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 6.8pt;
+  letter-spacing: 0.15em;
+  color: var(--teal);
+  margin-bottom: 1mm;
+}
+.treasure {
+  background: #ffffff;
+  border: 0.6pt dashed var(--gold);
+  padding: 2.8mm 3.5mm;
+  margin: 3.5mm 0 3.5mm;
+  font-size: 8.9pt;
+  break-inside: avoid;
+}
+.treasure::before {
+  content: "SKARB";
+  display: block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 6.8pt;
+  letter-spacing: 0.15em;
+  color: var(--red);
+  margin-bottom: 1mm;
+}
+.clue {
+  border-left: 2pt solid var(--blue);
+  padding-left: 3mm;
+  margin: 0 0 2.6mm;
+}
+.clue b { color: var(--blue); }
+.objective {
+  border: 0.8pt solid var(--red);
+  padding: 2.4mm 3mm;
+  margin: 0 0 3.5mm;
+  font-size: 9.2pt;
+  background: #ffffff;
+}
+.objective::before {
+  content: "CEL SCENY";
+  display: block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 6.8pt;
+  letter-spacing: 0.15em;
+  color: var(--red);
+  margin-bottom: 1mm;
+}
+
+/* ---------- Statblock ---------- */
+.statblock {
+  background: var(--paper-light);
+  border: 0.8pt solid var(--red);
+  border-top: 3pt solid var(--red);
+  padding: 3mm 3.6mm;
+  margin: 0 0 4mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8.25pt;
+  line-height: 1.35;
+  break-inside: avoid;
+}
+.statblock h3 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 11.8pt;
+  color: var(--red-dark);
+  margin: 0 0 0.8mm;
+}
+.statblock .meta {
+  font-style: italic;
+  color: var(--muted);
+  margin-bottom: 1.4mm;
+  font-size: 8.1pt;
+}
+.statblock .rule {
+  border-top: 0.5pt solid var(--gold);
+  margin: 1.2mm 0;
+}
+.statblock .abilities {
+  display: flex;
+  justify-content: space-between;
+  gap: 1mm;
+  text-align: center;
+  margin: 1.4mm 0;
+  padding: 1mm 0;
+  border-top: 0.5pt solid var(--rule);
+  border-bottom: 0.5pt solid var(--rule);
+}
+.statblock .abilities div { flex: 1; }
+.statblock .abilities .label {
+  display: block;
+  font-size: 6.6pt;
+  letter-spacing: 0.1em;
+  color: var(--red);
+  font-weight: 700;
+}
+.statblock .abilities .score { font-size: 8.6pt; font-weight: 700; }
+.statblock .kv { margin: 0.55mm 0; }
+.statblock .kv b { color: var(--red-dark); }
+.statblock .trait { margin: 1.1mm 0 0; }
+.statblock .trait b, .statblock .action b { color: var(--red-dark); }
+.statblock .actions-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 9pt;
+  color: var(--red-dark);
+  border-top: 0.8pt solid var(--gold);
+  padding-top: 1.2mm;
+  margin-top: 1.8mm;
+}
+.statblock .actions-title:first-of-type { margin-top: 1mm; }
+.statblock.wide { column-span: all; }
+
+/* ---------- Tabele ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8.55pt;
+  line-height: 1.32;
+  margin: 4.5mm 0 5mm;
+  break-inside: avoid;
+}
+th {
+  background: #f3efe6;
+  color: var(--red-dark);
+  text-align: left;
+  padding: 1.3mm 1.8mm;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border-bottom: 1pt solid var(--gold);
+}
+td {
+  border-bottom: 0.4pt solid var(--rule);
+  padding: 1.1mm 1.8mm;
+  vertical-align: top;
+}
+tr:nth-child(even) td { background: #fbfaf7; }
+.dice {
+  width: 12mm;
+  text-align: center;
+  font-weight: 700;
+  color: var(--red);
+}
+.table-wide { column-span: all; }
+.table-caption {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.4pt;
+  color: var(--muted);
+  margin-top: -3.2mm;
+  margin-bottom: 5mm;
+}
+
+/* ---------- Flow / diagram ---------- */
+.flow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.2mm;
+  align-items: stretch;
+  margin: 4.5mm 0 5mm;
+  break-inside: avoid;
+}
+.flow-step {
+  background: #ffffff;
+  border: 0.5pt solid var(--rule);
+  border-top: 2pt solid var(--gold);
+  padding: 2.2mm 2.6mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.8pt;
+  line-height: 1.3;
+}
+.flow-step b {
+  display: block;
+  font-family: "Cinzel", Georgia, serif;
+  color: var(--red-dark);
+  font-size: 8.4pt;
+  margin-bottom: 0.8mm;
+}
+.flow-arrow {
+  display: none;
+}
+
+/* ---------- Spis treści ---------- */
+.toc {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 9pt;
+  line-height: 1.55;
+}
+.toc div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 0.4pt dotted var(--gold);
+  padding: 0.8mm 0;
+}
+.toc span:last-child { color: var(--muted); font-size: 7.8pt; }
+.toc .toc-part {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 9.5pt;
+  color: var(--red-dark);
+  border-bottom: 0.8pt solid var(--gold);
+  margin-top: 2.5mm;
+}
+
+/* ---------- NPC / obsada ---------- */
+.npc {
+  border-left: 2.5pt solid var(--gold);
+  padding-left: 3mm;
+  margin: 0 0 3.2mm;
+  break-inside: avoid;
+}
+.npc h4 { margin-bottom: 1mm; }
+.npc .role {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.6pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 1mm;
+}
+.npc p { margin-bottom: 1.4mm; }
+.npc .want { color: var(--red-dark); font-weight: 700; }
+
+/* ---------- Mapa w książce ---------- */
+.map-figure {
+  margin: 5mm 0 5mm;
+  break-inside: avoid;
+  /* Maps belong outside .columns. Do not use column-span:all: Chrome may
+     push the whole multi-column block to the next page and leave a blank. */
+}
+.map-figure svg, .map-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 112mm;
+  height: auto;
+  margin: 0 auto;
+  border: 0.8pt solid var(--ink-soft);
+  background: #f3ead6;
+}
+.map-figure figcaption {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.8pt;
+  color: var(--muted);
+  margin-top: 1.4mm;
+  display: flex;
+  justify-content: space-between;
+  gap: 4mm;
+}
+
+/* ---------- Handouty ---------- */
+.handout {
+  page: full;
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 18mm;
+  background: var(--paper);
+  position: relative;
+  break-after: page;
+}
+.handout .paper {
+  background: #ffffff;
+  border: 0.6pt solid #c9b28b;
+  padding: 16mm 18mm;
+  height: 100%;
+  box-sizing: border-box;
+}
+.handout .paper h1 {
+  font-size: 21pt;
+  margin-bottom: 5mm;
+}
+.handout .paper p { font-size: 11pt; line-height: 1.55; }
+.handout .paper .sig {
+  text-align: right;
+  font-style: italic;
+  margin-top: 12mm;
+  color: var(--ink-soft);
+}
+.handout .paper .seal {
+  position: absolute;
+  right: 32mm;
+  bottom: 38mm;
+  width: 26mm;
+  height: 26mm;
+  border: 2pt solid rgba(123, 31, 31, 0.55);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 6.6pt;
+  color: rgba(123, 31, 31, 0.7);
+  transform: rotate(-8deg);
+}
+.map-page {
+  page: landscape;
+  width: 297mm;
+  height: 210mm;
+  box-sizing: border-box;
+  padding: 10mm 12mm;
+  background: var(--paper);
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+}
+.map-page .map-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1.2pt solid var(--gold);
+  padding-bottom: 1.5mm;
+  margin-bottom: 3mm;
+}
+.map-page .map-head h2 {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 14pt;
+}
+.map-page .map-head .tag {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.6pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.map-page .map-body {
+  flex: 1;
+  display: flex;
+  gap: 5mm;
+  min-height: 0;
+}
+.map-page .map-canvas {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+.map-page .map-canvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 172mm;
+  border: 0.8pt solid var(--ink-soft);
+  background: #f3ead6;
+}
+.map-page .map-notes {
+  width: 58mm;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8pt;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.map-page .map-notes h3 {
+  font-size: 9.5pt;
+  margin-bottom: 1.5mm;
+}
+.map-page .map-notes p { text-align: left; }
+.map-page .map-foot {
+  display: flex;
+  justify-content: space-between;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.2pt;
+  color: var(--muted);
+  border-top: 0.5pt solid var(--rule);
+  padding-top: 1.2mm;
+  margin-top: 2mm;
+}
+
+/* ---------- Ozdobnik otwarcia części ---------- */
+.part-art {
+  display: block;
+  width: 78%;
+  max-width: 145mm;
+  margin: 9mm auto 0;
+  opacity: 0.5;
+  break-inside: avoid;
+}
+.part-art svg { display: block; width: 100%; height: auto; }
+.part-quote {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 9.5pt;
+  margin: 1mm 0 0;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Ściąga DM ---------- */
+.cheat-sheet {
+  background: var(--paper-light);
+  border: 1pt solid var(--gold);
+  padding: 4mm 5mm;
+  break-inside: avoid;
+}
+.cheat-sheet h2 { border: 0; padding: 0; margin-bottom: 2.5mm; }
+.cheat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3mm 6mm;
+  font-size: 9pt;
+}
+.cheat-grid h4 { margin-bottom: 0.8mm; }
+.cheat-grid ul { margin: 0; padding-left: 4mm; }
+.cheat-grid li { margin-bottom: 0.6mm; }
+
+/* ---------- Stopka / kolofon ---------- */
+.colophon {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7.6pt;
+  color: var(--muted);
+  border-top: 0.8pt solid var(--gold);
+  padding-top: 3mm;
+  margin-top: 6mm;
+}
+.colophon p { text-align: left; margin-bottom: 1mm; }
+.notes-page {
+  break-before: page;
+}
+.notes-inline {
+  margin-top: 5mm;
+}
+.notes-inline h2 {
+  margin-bottom: 2mm;
+}
+.notes-line {
+  border-bottom: 0.5pt solid var(--rule);
+  height: 7mm;
+}
+
+/* ---------- Utility ---------- */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm 6mm;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+}
+.statline {
+  display: flex;
+  gap: 5mm;
+  flex-wrap: wrap;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 9pt;
+}
+.statline b { color: var(--red-dark); }
+.tag {
+  display: inline-block;
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 7pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 0.5pt solid var(--gold);
+  padding: 0.4mm 1.4mm;
+  color: var(--red);
+  margin: 0 1mm 1mm 0;
+}
+.badge-line {
+  font-family: "Alegreya Sans", sans-serif;
+  font-size: 8pt;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+hr.ornament {
+  border: 0;
+  height: 4mm;
+  margin: 3mm 0;
+  background:
+    linear-gradient(90deg, transparent, var(--gold), transparent) center / 60% 0.5pt no-repeat;
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Mapy — Latarnia na Solnej Mieliźnie",
+  "subtitle": "Wrak, latarnia i zbiornik. Wersje DM i dla graczy.",
+  "scale_note": "mapa dopasowana do A4; do figurek 1 cala drukuj w 200% lub na A3",
+  "maps": [
+    {
+      "id": "m1",
+      "title": "Wrak na Solnej Mieliźnie",
+      "dm": "mapy/mapa-1-dm.svg",
+      "player": "mapy/mapa-1-player.svg",
+      "notes": [
+        "Płycizna (1) to trudny teren; kadłub (2) daje trzy czwarte osłony.",
+        "Maszt (3): wspinaczka Athletics DC 13; z góry widać latarnię i łódź Sowy.",
+        "W ładowni (4) leżą trzy utopione ciała i dzwon bosmana.",
+        "Jaskinia (5) to ciemna wnęka; dobra kryjówka dla łowcy lub łotra.",
+        "Sól na pokładzie działa jak grease — można ją przewrócić, by odciąć utopionych."
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Parter latarni",
+      "dm": "mapy/mapa-2-dm.svg",
+      "player": "mapy/mapa-2-player.svg",
+      "notes": [
+        "Hol (1): stół i beczki dają półosłonę; zegar bije sam.",
+        "Magazyn (2): pierwszy solny klucz; skrytka (7) za cegłą — Investigation DC 15.",
+        "Kuchnia (3): drugi klucz w kociołku; palenisko to hazard.",
+        "Kwatera (4): dziennik Ireny i trzeci klucz pod podłogą — Investigation DC 14.",
+        "Schody (5) to chokepoint na wieżę; zapadnia (6) prowadzi do zbiornika."
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Zbiornik pod latarnią",
+      "dm": "mapy/mapa-3-dm.svg",
+      "player": "mapy/mapa-3-player.svg",
+      "notes": [
+        "Woda jest trudna; platformy dają +5 stóp, prawa półka +10 stóp.",
+        "Filary (4) dają trzy czwarte osłony; łańcuchy (5) można zerwać albo się za nimi ukryć.",
+        "Ołtarz (3) i krąg rytualny to cel Maren; trzy gniazda na klucze.",
+        "Nisza (6) ukrywa wodę z solą — hazard grabiący istoty, które tam wejdą.",
+        "Skrytka (7) za ołtarzem zawiera list i holy water."
+      ]
+    }
+  ]
+}

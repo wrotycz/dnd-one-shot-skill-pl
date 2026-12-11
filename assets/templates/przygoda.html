@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} — przygoda jednostrzałowa D&D 5e (2014)</title>
+<link rel="stylesheet" href="assets/booklet.css">
+</head>
+<body>
+
+<!-- ============================================================
+     OKŁADKA
+     ============================================================ -->
+<section class="cover">
+  <div class="frame"></div>
+  <div class="badge">D&amp;D 5e<br>2014</div>
+  <div class="content">
+    <div class="kicker">Przygoda jednostrzałowa</div>
+    <h1>{{TITLE}}</h1>
+    <div class="rule"></div>
+    <div class="subtitle">{{SUBTITLE}}</div>
+    <div class="rule"></div>
+    <p class="pitch">{{PITCH}}</p>
+  </div>
+  <div class="meta">
+    <div>Poziom<b>{{LEVEL}}</b></div>
+    <div>Drużyna<b>{{PARTY}}</b></div>
+    <div>Czas<b>{{DURATION}}</b></div>
+  </div>
+  <div class="footer-note">{{TONE}} · {{DATE}} · materiał domowy, nieoficjalny</div>
+
+  <!-- Ozdobnik okładki: kompas i fale. Można podmienić na własną grafikę. -->
+  <svg class="cover-art" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g fill="none" stroke="#d9b877" stroke-width="1.2">
+      <circle cx="300" cy="300" r="210"/>
+      <circle cx="300" cy="300" r="170"/>
+      <circle cx="300" cy="300" r="112"/>
+      <path d="M300 55 322 278 545 300 322 322 300 545 278 322 55 300 278 278Z"/>
+      <path d="M300 120 312 288 480 300 312 312 300 480 288 312 120 300 288 288Z"/>
+      <path d="M0 430c40-22 80-22 120 0s80 22 120 0 80-22 120 0 80 22 120 0 80-22 120 0 80 22 120 0"/>
+      <path d="M0 470c40-22 80-22 120 0s80 22 120 0 80-22 120 0 80 22 120 0 80-22 120 0 80 22 120 0"/>
+      <path d="M0 510c40-22 80-22 120 0s80 22 120 0 80-22 120 0 80 22 120 0 80-22 120 0 80 22 120 0"/>
+    </g>
+  </svg>
+</section>
+
+<!-- ============================================================
+     STRONA TYTUŁOWA / FRONTMATTER
+     ============================================================ -->
+<section class="frontmatter">
+  <div class="product-line">Przygoda jednostrzałowa · D&amp;D 5e (2014)</div>
+  <h1>{{TITLE}}</h1>
+  <p class="lede">{{SUBTITLE}}</p>
+
+  <div class="title-meta">
+    <span><b>Poziom</b> {{LEVEL}}</span>
+    <span><b>Drużyna</b> {{PARTY}}</span>
+    <span><b>Czas</b> {{DURATION}}</span>
+    <span><b>Ton</b> {{TONE}}</span>
+  </div>
+
+  <p class="title-logline">{{LOGLINE}}</p>
+
+  <p class="title-note"><b>Zawartość:</b> {{CONTENT_NOTES}} Przed sesją ustal sygnał przerwania sceny. <b>Zasady:</b> D&amp;D 5e (2014), <i>Player's Handbook</i>; opcjonalnie {{OPTIONAL_RULES}}.</p>
+  <p class="title-note"><b>Jak korzystać:</b> książka przygody + <span class="nowrap">mapy.pdf</span> (DM i gracze) + <span class="nowrap">karty/*.pdf</span>. Ramki „Czytaj na głos” są gotowe do przeczytania; reszta to materiał dla DM.</p>
+
+  <div class="kicker">Spis treści</div>
+  <div class="toc">
+    <div><span>Wprowadzenie i streszczenie</span><span class="toc-page" data-search="Streszczenie przygody">—</span></div>
+    <div><span>Obsada</span><span class="toc-page" data-search="Obsada">—</span></div>
+    <div class="toc-part"><span>Część I — {{PART1_TITLE}}</span><span></span></div>
+    <div><span>Scena 1: {{PART1_SCENE}}</span><span class="toc-page" data-search="Scena 1">—</span></div>
+    <div class="toc-part"><span>Część II — {{PART2_TITLE}}</span><span></span></div>
+    <div><span>Scena 2: {{PART2_SCENE}}</span><span class="toc-page" data-search="Scena 2">—</span></div>
+    <div class="toc-part"><span>Część III — {{PART3_TITLE}}</span><span></span></div>
+    <div><span>Scena 3: {{PART3_SCENE}}</span><span class="toc-page" data-search="Scena 3">—</span></div>
+    <div><span>Zakończenie i nagrody</span><span class="toc-page" data-search="Wariant A">—</span></div>
+    <div><span>Dodatki: skarby, potwory, tabele, materiały</span><span class="toc-page" data-search="Przedmioty magiczne">—</span></div>
+    <div><span>Postacie do wyboru</span><span class="toc-page" data-search="Postacie do wyboru">—</span></div>
+    <div><span>Ściąga DM</span><span class="toc-page" data-search="Ściąga DM">—</span></div>
+  </div>
+
+  <div class="colophon">
+    <p><b>{{TITLE}}</b> · przygoda jednostrzałowa do D&amp;D 5e (2014) · {{DATE}}</p>
+    <p>Materiał domowy, nieoficjalny. Nie zawiera znaków towarowych ani grafik Wizards of the Coast. Zasady 5e (2014) — <i>Player's Handbook</i>, <i>Dungeon Master's Guide</i>, <i>Monster Manual</i>.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     WPROWADZENIE
+     ============================================================ -->
+<section class="page-break">
+  <div class="product-line">Wprowadzenie</div>
+  <h1>Streszczenie przygody</h1>
+
+  <div class="objective wide">
+    <b>Logline:</b> {{LOGLINE}}
+  </div>
+
+  <div class="columns">
+    <h2>Tło</h2>
+    <p class="dropcap">{{BACKGROUND_P1}}</p>
+    <p>{{BACKGROUND_P2}}</p>
+    <p>{{BACKGROUND_P3}}</p>
+
+    <h2>Streszczenie dla DM</h2>
+    <p>{{SYNOPSIS}}</p>
+
+    <div class="dm-note">
+      <b>Prawda za sceną:</b> {{HIDDEN_TRUTH}} Gracze mogą ją odkryć w całości, częściowo albo wcale — każda z tych opcji prowadzi do satysfakcjonującego zakończenia.
+    </div>
+
+    <h2>Zaczepki</h2>
+    <p>Wybierz jedną zaczepkę dopasowaną do drużyny albo przedstaw dwie i pozwól graczom wybrać. Każda prowadzi do pierwszej sceny.</p>
+    <p><b>1. {{HOOK1_NAME}}.</b> {{HOOK1_TEXT}}</p>
+    <p><b>2. {{HOOK2_NAME}}.</b> {{HOOK2_TEXT}}</p>
+    <p><b>3. {{HOOK3_NAME}}.</b> {{HOOK3_TEXT}}</p>
+
+    <h2>Przebieg w skrócie</h2>
+    <div class="flow">
+      <div class="flow-step"><b>Scena 1</b>{{FLOW1}}</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>Scena 2</b>{{FLOW2}}</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>Scena 3</b>{{FLOW3}}</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><b>Finał</b>{{FLOW4}}</div>
+    </div>
+
+    <h2>Zegar presji</h2>
+    <p>{{CLOCK}}</p>
+    <table class="table-wide">
+      <thead><tr><th>Kiedy</th><th>Co się dzieje</th><th>Sygnał dla graczy</th></tr></thead>
+      <tbody>
+        <tr><td>Start</td><td>{{CLOCK0}}</td><td>{{CLOCK0_SIGN}}</td></tr>
+        <tr><td>Po scenie 1</td><td>{{CLOCK1}}</td><td>{{CLOCK1_SIGN}}</td></tr>
+        <tr><td>Po scenie 2</td><td>{{CLOCK2}}</td><td>{{CLOCK2_SIGN}}</td></tr>
+        <tr><td>Finał</td><td>{{CLOCK3}}</td><td>{{CLOCK3_SIGN}}</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================
+     OBSADA
+     ============================================================ -->
+<section class="page-break">
+  <div class="product-line">Kto jest kim</div>
+  <h1>Obsada</h1>
+  <p class="lede">Każda postać ma pragnienie, sekret i sposób mówienia. To wystarczy, by improwizować.</p>
+
+  <div class="columns">
+    <table class="table-wide">
+      <thead><tr><th>Postać</th><th>Rola</th><th>Pragnienie</th><th>Sekret</th><th>Głos / tell</th></tr></thead>
+      <tbody>
+        <tr><td><b>{{NPC1_NAME}}</b></td><td>{{NPC1_ROLE}}</td><td>{{NPC1_WANT}}</td><td>{{NPC1_SECRET}}</td><td>{{NPC1_VOICE}}</td></tr>
+        <tr><td><b>{{NPC2_NAME}}</b></td><td>{{NPC2_ROLE}}</td><td>{{NPC2_WANT}}</td><td>{{NPC2_SECRET}}</td><td>{{NPC2_VOICE}}</td></tr>
+        <tr><td><b>{{NPC3_NAME}}</b></td><td>{{NPC3_ROLE}}</td><td>{{NPC3_WANT}}</td><td>{{NPC3_SECRET}}</td><td>{{NPC3_VOICE}}</td></tr>
+        <tr><td><b>{{NPC4_NAME}}</b></td><td>{{NPC4_ROLE}}</td><td>{{NPC4_WANT}}</td><td>{{NPC4_SECRET}}</td><td>{{NPC4_VOICE}}</td></tr>
+      </tbody>
+    </table>
+
+    <div class="npc keep">
+      <h4>{{NPC1_NAME}}</h4>
+      <div class="role">{{NPC1_ROLE}}</div>
+      <p><span class="want">Pragnienie:</span> {{NPC1_WANT_LONG}}</p>
+      <p><b>Co wie:</b> {{NPC1_KNOWS}}</p>
+      <p><b>Jak reaguje:</b> {{NPC1_REACTION}}</p>
+      <p><b>Jeśli dojdzie do walki:</b> {{NPC1_STATBLOCK}}</p>
+    </div>
+
+    <div class="npc keep">
+      <h4>{{NPC2_NAME}}</h4>
+      <div class="role">{{NPC2_ROLE}}</div>
+      <p><span class="want">Pragnienie:</span> {{NPC2_WANT_LONG}}</p>
+      <p><b>Co wie:</b> {{NPC2_KNOWS}}</p>
+      <p><b>Jak reaguje:</b> {{NPC2_REACTION}}</p>
+      <p><b>Jeśli dojdzie do walki:</b> {{NPC2_STATBLOCK}}</p>
+    </div>
+
+    <h2>Zasada trzech wskazówek</h2>
+    <p>Każda istotna informacja pojawia się w co najmniej trzech miejscach: u NPC, w otoczeniu i w dokumencie/przedmiocie. Nie blokuj śledztwa za jednym rzutem — nieudany test kosztuje czas, zasoby albo zwraca uwagę wroga, ale nie zatrzymuje sceny.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CZĘŚĆ I
+     ============================================================ -->
+<section class="page-break">
+  <div class="part-banner">
+    <div class="part-number">Część I</div>
+    <h2>{{PART1_TITLE}}</h2>
+    <p>{{PART1_PITCH}}</p>
+  </div>
+
+  <div class="columns">
+    <div class="objective wide"><b>Cel części:</b> {{PART1_GOAL}}</div>
+
+    <h2>Scena 1: {{PART1_SCENE}}</h2>
+    <p>{{PART1_SETUP}}</p>
+
+    <div class="read-aloud">
+      <p>{{PART1_READALOUD}}</p>
+    </div>
+
+    <div class="dm-note">
+      <b>Co tu się dzieje:</b> {{PART1_DM_NOTES}}
+    </div>
+
+    <h3>Kluczowe lokacje</h3>
+    <p><b>1. {{AREA1_NAME}}.</b> {{AREA1_TEXT}}</p>
+    <p><b>2. {{AREA2_NAME}}.</b> {{AREA2_TEXT}}</p>
+    <p><b>3. {{AREA3_NAME}}.</b> {{AREA3_TEXT}}</p>
+
+    <h3>NPC na scenie</h3>
+    <p>{{PART1_NPC}}</p>
+
+    <h3>Testy i konsekwencje</h3>
+    <table>
+      <thead><tr><th>Test</th><th>DC</th><th>Sukces</th><th>Porażka</th></tr></thead>
+      <tbody>
+        <tr><td>{{TEST1}}</td><td>{{DC1}}</td><td>{{TEST1_OK}}</td><td>{{TEST1_FAIL}}</td></tr>
+        <tr><td>{{TEST2}}</td><td>{{DC2}}</td><td>{{TEST2_OK}}</td><td>{{TEST2_FAIL}}</td></tr>
+        <tr><td>{{TEST3}}</td><td>{{DC3}}</td><td>{{TEST3_OK}}</td><td>{{TEST3_FAIL}}</td></tr>
+      </tbody>
+    </table>
+
+    <div class="clue">
+      <b>Wskazówka:</b> {{PART1_CLUE}}
+    </div>
+
+    <h3>Jeśli gracze utkną</h3>
+    <p>{{PART1_STUCK}}</p>
+
+    <h3>Przejście dalej</h3>
+    <p>{{PART1_TRANSITION}}</p>
+
+    <div class="scaling">
+      <b>3 graczy:</b> {{PART1_SCALE3}}<br>
+      <b>5 graczy:</b> {{PART1_SCALE5}}
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CZĘŚĆ II
+     ============================================================ -->
+<section class="page-break">
+  <div class="part-banner">
+    <div class="part-number">Część II</div>
+    <h2>{{PART2_TITLE}}</h2>
+    <p>{{PART2_PITCH}}</p>
+  </div>
+
+  <div class="columns">
+    <div class="objective wide"><b>Cel części:</b> {{PART2_GOAL}}</div>
+
+    <h2>Scena 2: {{PART2_SCENE}}</h2>
+    <p>{{PART2_SETUP}}</p>
+
+    <div class="read-aloud">
+      <p>{{PART2_READALOUD}}</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="page-break">
+  <div class="product-line">Część II · mapa</div>
+  <h3>Mapa {{MAP1_NUMBER}}: {{MAP1_TITLE}}</h3>
+  <p>Mapa w wersji DM i dla graczy znajduje się w <span class="nowrap">mapy.pdf</span> (s. {{MAP1_PAGE}}). Numeracja poniżej odpowiada oznaczeniom na mapie.</p>
+
+  <div class="map-figure">
+    <!-- INLINE_SVG: mapy/{{MAP1_FILE}} -->
+    <figcaption><span>Mapa {{MAP1_NUMBER}} — {{MAP1_TITLE}}</span><span>1 kratka = 5 stóp</span></figcaption>
+  </div>
+
+  <div class="columns">
+    <h3>Klucz lokacji</h3>
+    <p><b>1. {{LOC1_NAME}}.</b> {{LOC1_TEXT}}</p>
+    <p><b>2. {{LOC2_NAME}}.</b> {{LOC2_TEXT}}</p>
+    <p><b>3. {{LOC3_NAME}}.</b> {{LOC3_TEXT}}</p>
+    <p><b>4. {{LOC4_NAME}}.</b> {{LOC4_TEXT}}</p>
+
+    <h3>Spotkanie: {{ENCOUNTER1_NAME}}</h3>
+    <p><b>Wrogowie:</b> {{ENCOUNTER1_ENEMIES}}</p>
+    <p><b>Taktyka:</b> {{ENCOUNTER1_TACTICS}}</p>
+    <p><b>Terrain i okazje:</b> {{ENCOUNTER1_TERRAIN}}</p>
+    <p><b>Jak wygrać inaczej niż walką:</b> {{ENCOUNTER1_ALT}}</p>
+
+    <div class="treasure">
+      {{ENCOUNTER1_TREASURE}}
+    </div>
+
+    <div class="statblock">
+      <h3>{{MONSTER1_NAME}}</h3>
+      <div class="meta">{{MONSTER1_META}}</div>
+      <div class="rule"></div>
+      <div class="kv"><b>AC</b> {{MONSTER1_AC}} · <b>HP</b> {{MONSTER1_HP}} · <b>Speed</b> {{MONSTER1_SPEED}}</div>
+      <div class="abilities">
+        <div><span class="label">STR</span><span class="score">{{MONSTER1_STR}}</span></div>
+        <div><span class="label">DEX</span><span class="score">{{MONSTER1_DEX}}</span></div>
+        <div><span class="label">CON</span><span class="score">{{MONSTER1_CON}}</span></div>
+        <div><span class="label">INT</span><span class="score">{{MONSTER1_INT}}</span></div>
+        <div><span class="label">WIS</span><span class="score">{{MONSTER1_WIS}}</span></div>
+        <div><span class="label">CHA</span><span class="score">{{MONSTER1_CHA}}</span></div>
+      </div>
+      <div class="kv"><b>Skills</b> {{MONSTER1_SKILLS}}</div>
+      <div class="kv"><b>Senses</b> {{MONSTER1_SENSES}} · <b>Languages</b> {{MONSTER1_LANGUAGES}}</div>
+      <div class="kv"><b>CR</b> {{MONSTER1_CR}} ({{MONSTER1_XP}} XP) · <b>PB</b> {{MONSTER1_PB}}</div>
+      <div class="trait"><b>{{MONSTER1_TRAIT_NAME}}.</b> {{MONSTER1_TRAIT_TEXT}}</div>
+      <div class="actions-title">Actions</div>
+      <div class="action"><b>{{MONSTER1_ACTION_NAME}}.</b> {{MONSTER1_ACTION_TEXT}}</div>
+    </div>
+
+    <div class="scaling">
+      <b>3 graczy:</b> {{PART2_SCALE3}}<br>
+      <b>5 graczy:</b> {{PART2_SCALE5}}
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CZĘŚĆ III
+     ============================================================ -->
+<section class="page-break">
+  <div class="part-banner">
+    <div class="part-number">Część III</div>
+    <h2>{{PART3_TITLE}}</h2>
+    <p>{{PART3_PITCH}}</p>
+  </div>
+
+  <div class="columns">
+    <div class="objective wide"><b>Cel części:</b> {{PART3_GOAL}}</div>
+
+    <h2>Scena 3: {{PART3_SCENE}}</h2>
+    <p>{{PART3_SETUP}}</p>
+
+    <div class="read-aloud">
+      <p>{{PART3_READALOUD}}</p>
+    </div>
+
+    <h3>Finał: {{FINAL_NAME}}</h3>
+    <p><b>Cel wroga:</b> {{VILLAIN_GOAL}}</p>
+    <p><b>Plan wroga:</b> {{VILLAIN_PLAN}}</p>
+    <p><b>Fazy walki:</b> {{FINAL_PHASES}}</p>
+    <p><b>Lair actions / terrain:</b> {{FINAL_LAIR}}</p>
+    <p><b>Możliwe rozwiązania:</b> {{FINAL_SOLUTIONS}}</p>
+
+    <div class="statblock wide">
+      <h3>{{BOSS_NAME}}</h3>
+      <div class="meta">{{BOSS_META}}</div>
+      <div class="rule"></div>
+      <div class="kv"><b>AC</b> {{BOSS_AC}} · <b>HP</b> {{BOSS_HP}} · <b>Speed</b> {{BOSS_SPEED}}</div>
+      <div class="abilities">
+        <div><span class="label">STR</span><span class="score">{{BOSS_STR}}</span></div>
+        <div><span class="label">DEX</span><span class="score">{{BOSS_DEX}}</span></div>
+        <div><span class="label">CON</span><span class="score">{{BOSS_CON}}</span></div>
+        <div><span class="label">INT</span><span class="score">{{BOSS_INT}}</span></div>
+        <div><span class="label">WIS</span><span class="score">{{BOSS_WIS}}</span></div>
+        <div><span class="label">CHA</span><span class="score">{{BOSS_CHA}}</span></div>
+      </div>
+      <div class="kv"><b>Saves</b> {{BOSS_SAVES}} · <b>Skills</b> {{BOSS_SKILLS}}</div>
+      <div class="kv"><b>Senses</b> {{BOSS_SENSES}} · <b>Languages</b> {{BOSS_LANGUAGES}}</div>
+      <div class="kv"><b>CR</b> {{BOSS_CR}} ({{BOSS_XP}} XP) · <b>PB</b> {{BOSS_PB}}</div>
+      <div class="trait"><b>{{BOSS_TRAIT_NAME}}.</b> {{BOSS_TRAIT_TEXT}}</div>
+      <div class="actions-title">Actions</div>
+      <div class="action"><b>{{BOSS_ACTION_NAME}}.</b> {{BOSS_ACTION_TEXT}}</div>
+      <div class="actions-title">Legendary Actions</div>
+      <div class="action"><b>{{BOSS_LEGENDARY_NAME}}.</b> {{BOSS_LEGENDARY_TEXT}}</div>
+    </div>
+
+    <h2>Zakończenie</h2>
+    <p>{{ENDING}}</p>
+    <p><b>Wariant A — {{ENDING_A_NAME}}:</b> {{ENDING_A}}</p>
+    <p><b>Wariant B — {{ENDING_B_NAME}}:</b> {{ENDING_B}}</p>
+    <p><b>Wariant C — {{ENDING_C_NAME}}:</b> {{ENDING_C}}</p>
+
+    <div class="treasure">
+      <b>Nagrody:</b> {{REWARDS}}
+    </div>
+
+    <div class="scaling">
+      <b>Awans:</b> {{LEVELUP}}<br>
+      <b>Kontynuacja:</b> {{SEQUEL_HOOK}}
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DODATKI
+     ============================================================ -->
+<section class="page-break">
+  <div class="product-line">Dodatek A</div>
+  <h1>Przedmioty magiczne</h1>
+  <div class="columns">
+    <div class="statblock">
+      <h3>{{ITEM_NAME}}</h3>
+      <div class="meta">{{ITEM_TYPE}}, {{ITEM_RARITY}}{{ITEM_ATTUNEMENT}}</div>
+      <div class="rule"></div>
+      <p>{{ITEM_DESCRIPTION}}</p>
+      <p><b>Zachęta fabularna:</b> {{ITEM_HOOK}}</p>
+    </div>
+    <div class="dm-note">
+      <b>Uwaga balansowa:</b> {{ITEM_BALANCE}}
+    </div>
+  </div>
+</section>
+
+<section class="page-break">
+  <div class="product-line">Dodatek B</div>
+  <h1>Potwory i NPC</h1>
+  <p class="lede">Statblocki w formacie 5e (2014). Sortuj alfabetycznie; w tekście odwołuj się do nich skrótami.</p>
+  <div class="columns">
+    <div class="statblock">
+      <h3>{{MONSTER2_NAME}}</h3>
+      <div class="meta">{{MONSTER2_META}}</div>
+      <div class="rule"></div>
+      <div class="kv"><b>AC</b> {{MONSTER2_AC}} · <b>HP</b> {{MONSTER2_HP}} · <b>Speed</b> {{MONSTER2_SPEED}}</div>
+      <div class="abilities">
+        <div><span class="label">STR</span><span class="score">{{MONSTER2_STR}}</span></div>
+        <div><span class="label">DEX</span><span class="score">{{MONSTER2_DEX}}</span></div>
+        <div><span class="label">CON</span><span class="score">{{MONSTER2_CON}}</span></div>
+        <div><span class="label">INT</span><span class="score">{{MONSTER2_INT}}</span></div>
+        <div><span class="label">WIS</span><span class="score">{{MONSTER2_WIS}}</span></div>
+        <div><span class="label">CHA</span><span class="score">{{MONSTER2_CHA}}</span></div>
+      </div>
+      <div class="kv"><b>Senses</b> {{MONSTER2_SENSES}} · <b>Languages</b> {{MONSTER2_LANGUAGES}}</div>
+      <div class="kv"><b>CR</b> {{MONSTER2_CR}} ({{MONSTER2_XP}} XP) · <b>PB</b> {{MONSTER2_PB}}</div>
+      <div class="trait"><b>{{MONSTER2_TRAIT_NAME}}.</b> {{MONSTER2_TRAIT_TEXT}}</div>
+      <div class="actions-title">Actions</div>
+      <div class="action"><b>{{MONSTER2_ACTION_NAME}}.</b> {{MONSTER2_ACTION_TEXT}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="page-break">
+  <div class="product-line">Dodatek C</div>
+  <h1>Tabele losowe</h1>
+  <p class="lede">Rzuć przed sesją albo wtedy, gdy gracze zboczą z drogi. Wynik ma być zaczynem, nie wyrokiem.</p>
+  <div class="columns">
+    <h2>Tabela 1: {{TABLE1_TITLE}}</h2>
+    <table>
+      <thead><tr><th class="dice">d{{TABLE1_DIE}}</th><th>Wynik</th></tr></thead>
+      <tbody>
+        <tr><td class="dice">1</td><td>{{TABLE1_R1}}</td></tr>
+        <tr><td class="dice">2</td><td>{{TABLE1_R2}}</td></tr>
+        <tr><td class="dice">3</td><td>{{TABLE1_R3}}</td></tr>
+        <tr><td class="dice">4</td><td>{{TABLE1_R4}}</td></tr>
+        <tr><td class="dice">5</td><td>{{TABLE1_R5}}</td></tr>
+        <tr><td class="dice">6</td><td>{{TABLE1_R6}}</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Tabela 2: {{TABLE2_TITLE}}</h2>
+    <table>
+      <thead><tr><th class="dice">d{{TABLE2_DIE}}</th><th>Wynik</th></tr></thead>
+      <tbody>
+        <tr><td class="dice">1</td><td>{{TABLE2_R1}}</td></tr>
+        <tr><td class="dice">2</td><td>{{TABLE2_R2}}</td></tr>
+        <tr><td class="dice">3</td><td>{{TABLE2_R3}}</td></tr>
+        <tr><td class="dice">4</td><td>{{TABLE2_R4}}</td></tr>
+        <tr><td class="dice">5</td><td>{{TABLE2_R5}}</td></tr>
+        <tr><td class="dice">6</td><td>{{TABLE2_R6}}</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================
+     MATERIAŁY DLA GRACZY
+     ============================================================ -->
+<section class="handout">
+  <div class="paper">
+    <div class="product-line">Materiał dla graczy</div>
+    <h1>{{HANDOUT1_TITLE}}</h1>
+    <p>{{HANDOUT1_P1}}</p>
+    <p>{{HANDOUT1_P2}}</p>
+    <p>{{HANDOUT1_P3}}</p>
+    <div class="sig">{{HANDOUT1_SIG}}</div>
+    <div class="seal">{{HANDOUT1_SEAL}}</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     POSTACIE DO WYBORU
+     ============================================================ -->
+<section class="page-break">
+  <div class="product-line">Dodatek D</div>
+  <h1>Postacie do wyboru</h1>
+  <p class="lede">Pięć gotowych postaci na poziom {{LEVEL}}. Każda ma własne karty w <span class="nowrap">karty/</span>; karty są wypełnione, ale nadal edytowalne.</p>
+
+  <table class="table-wide">
+    <thead><tr><th>Postać</th><th>Rola</th><th>Klasa</th><th>Zaleta</th><th>Osobisty haczyk</th></tr></thead>
+    <tbody>
+      <tr><td><b>{{PC1_NAME}}</b></td><td>{{PC1_ROLE}}</td><td>{{PC1_CLASS}}</td><td>{{PC1_STRENGTH}}</td><td>{{PC1_HOOK}}</td></tr>
+      <tr><td><b>{{PC2_NAME}}</b></td><td>{{PC2_ROLE}}</td><td>{{PC2_CLASS}}</td><td>{{PC2_STRENGTH}}</td><td>{{PC2_HOOK}}</td></tr>
+      <tr><td><b>{{PC3_NAME}}</b></td><td>{{PC3_ROLE}}</td><td>{{PC3_CLASS}}</td><td>{{PC3_STRENGTH}}</td><td>{{PC3_HOOK}}</td></tr>
+      <tr><td><b>{{PC4_NAME}}</b></td><td>{{PC4_ROLE}}</td><td>{{PC4_CLASS}}</td><td>{{PC4_STRENGTH}}</td><td>{{PC4_HOOK}}</td></tr>
+      <tr><td><b>{{PC5_NAME}}</b></td><td>{{PC5_ROLE}}</td><td>{{PC5_CLASS}}</td><td>{{PC5_STRENGTH}}</td><td>{{PC5_HOOK}}</td></tr>
+    </tbody>
+  </table>
+
+  <div class="columns">
+    <h2>Dla 3 graczy</h2>
+    <p>Wybierz {{PC_SET3}}.</p>
+    <h2>Dla 4 graczy</h2>
+    <p>Wybierz {{PC_SET4}}.</p>
+    <h2>Dla 5 graczy</h2>
+    <p>Wybierz wszystkie pięć postaci. Jeśli dwie osoby chcą grać tę samą rolę, użyj wariantów z Dodatku D lub zmień jedną kartę.</p>
+    <h2>Portrety</h2>
+    <p>Domyślnie karty nie mają portretów. Jeśli chcesz je dodać, wpisz odpowiednią opcję w briefie; portret trafi w pole „CHARACTER IMAGE” na drugiej stronie karty.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     ŚCIĄGA DM
+     ============================================================ -->
+<section class="page-break">
+  <div class="cheat-sheet">
+    <div class="product-line">Ściąga DM</div>
+    <h2>{{TITLE}} — jedna strona</h2>
+    <div class="cheat-grid">
+      <div>
+        <h4>Cel drużyny</h4>
+        <p>{{CHEAT_GOAL}}</p>
+        <h4>Zegar</h4>
+        <p>{{CHEAT_CLOCK}}</p>
+        <h4>Kluczowe DC</h4>
+        <ul>
+          <li>Łatwe: 10</li>
+          <li>Średnie: 15</li>
+          <li>Trudne: 20</li>
+          <li>Bardzo trudne: 25</li>
+        </ul>
+      </div>
+      <div>
+        <h4>NPC — jednym zdaniem</h4>
+        <p>{{CHEAT_NPCS}}</p>
+        <h4>Spotkania</h4>
+        <p>{{CHEAT_ENCOUNTERS}}</p>
+        <h4>Skarb i nagrody</h4>
+        <p>{{CHEAT_REWARDS}}</p>
+      </div>
+    </div>
+    <hr class="ornament">
+    <p class="small">Jeśli gracze utkną: ujawnij wskazówkę, skróć podróż, pozwól NPC wykonać pierwszy ruch. Jeśli idą za szybko: dodaj komplikację z tabeli losowej albo użyj zegara. Jeśli walka jest zbyt długa: obniż HP wroga o 25% i przyspiesz jego decyzje.</p>
+  </div>
+
+  <div class="notes-page">
+    <h2>Notatki z sesji</h2>
+    <div class="notes-line"></div><div class="notes-line"></div><div class="notes-line"></div>
+    <div class="notes-line"></div><div class="notes-line"></div><div class="notes-line"></div>
+    <div class="notes-line"></div><div class="notes-line"></div><div class="notes-line"></div>
+    <div class="notes-line"></div><div class="notes-line"></div><div class="notes-line"></div>
+  </div>
+</section>
+
+</body>
+</html>

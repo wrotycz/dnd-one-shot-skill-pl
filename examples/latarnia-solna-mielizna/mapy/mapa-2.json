@@ -1,0 +1,97 @@
+{
+  "title": "Parter latarni",
+  "subtitle": "Mapa 2. Wersja DM. 1 kratka = 5 stóp.",
+  "width": 20,
+  "height": 14,
+  "inches_per_square": 0.5,
+  "theme": "stone",
+  "grid": true,
+  "legend": false,
+  "floors": [
+    {"x": 2, "y": 2, "w": 8, "h": 6, "style": "wood"},
+    {"x": 10, "y": 2, "w": 8, "h": 6, "style": "stone"},
+    {"x": 2, "y": 8, "w": 5, "h": 4, "style": "wood"},
+    {"x": 7, "y": 8, "w": 5, "h": 4, "style": "wood"},
+    {"x": 12, "y": 8, "w": 6, "h": 4, "style": "stone"}
+  ],
+  "water": [
+    {"x": 2, "y": 10.8, "w": 2, "h": 1.2}
+  ],
+  "difficult": [
+    {"x": 14, "y": 3, "w": 2, "h": 2},
+    {"x": 2.4, "y": 9.8, "w": 2, "h": 1.4}
+  ],
+  "elevation": [
+    {"x": 2, "y": 2, "w": 5, "h": 2, "height": 5},
+    {"x": 12, "y": 8, "w": 6, "h": 2, "height": 5}
+  ],
+  "walls": [
+    {"x1": 2, "y1": 2, "x2": 18, "y2": 2},
+    {"x1": 2, "y1": 12, "x2": 18, "y2": 12},
+    {"x1": 2, "y1": 2, "x2": 2, "y2": 12},
+    {"x1": 18, "y1": 2, "x2": 18, "y2": 12},
+    {"x1": 10, "y1": 2, "x2": 10, "y2": 8},
+    {"x1": 2, "y1": 8, "x2": 10, "y2": 8},
+    {"x1": 7, "y1": 8, "x2": 7, "y2": 12},
+    {"x1": 12, "y1": 8, "x2": 12, "y2": 12},
+    {"x1": 10, "y1": 8, "x2": 18, "y2": 8}
+  ],
+  "doors": [
+    {"x": 10, "y": 5, "orientation": "v", "type": "door"},
+    {"x": 4, "y": 8, "orientation": "h", "type": "door"},
+    {"x": 9, "y": 8, "orientation": "h", "type": "door"},
+    {"x": 7, "y": 10, "orientation": "v", "type": "door"},
+    {"x": 12, "y": 10, "orientation": "v", "type": "door"},
+    {"x": 14, "y": 8, "orientation": "h", "type": "arch"},
+    {"x": 18, "y": 4, "orientation": "v", "type": "portcullis"},
+    {"x": 2, "y": 5, "orientation": "v", "type": "arch"}
+  ],
+  "cover": [
+    {"type": "table", "x": 4.5, "y": 4, "size": 1.8},
+    {"type": "bench", "x": 4.6, "y": 5.2, "size": 1.2},
+    {"type": "fireplace", "x": 2.4, "y": 6.2, "size": 1.2},
+    {"type": "bell", "x": 8.4, "y": 3, "size": 1},
+    {"type": "crate", "x": 3, "y": 3, "size": 1},
+    {"type": "barrel", "x": 3.5, "y": 4.1, "size": 1},
+    {"type": "shelf", "x": 8.4, "y": 6.4, "size": 1},
+    {"type": "hatch", "x": 7.2, "y": 6.4, "size": 1.2},
+    {"type": "crate", "x": 11, "y": 3, "size": 1.2},
+    {"type": "crate_stack", "x": 12.5, "y": 3, "size": 1},
+    {"type": "barrel", "x": 11, "y": 5.5, "size": 1},
+    {"type": "barrel", "x": 12.2, "y": 5.6, "size": 1},
+    {"type": "shelf", "x": 15.5, "y": 2.4, "size": 1.2},
+    {"type": "winch", "x": 16, "y": 5.5, "size": 1.2},
+    {"type": "chest", "x": 16.4, "y": 4.2, "size": 0.9},
+    {"type": "table", "x": 3, "y": 9, "size": 1.4},
+    {"type": "shelf", "x": 5.5, "y": 9, "size": 1},
+    {"type": "bed", "x": 8, "y": 9, "size": 1.5},
+    {"type": "table", "x": 10, "y": 10.5, "size": 1.2},
+    {"type": "chest", "x": 8.2, "y": 11, "size": 1},
+    {"type": "stairs", "x": 13, "y": 9, "size": 2.2},
+    {"type": "crate", "x": 16.5, "y": 10, "size": 1}
+  ],
+  "hazards": [
+    {"type": "fire", "x": 2.4, "y": 6.2, "size": 1.2},
+    {"type": "pit", "x": 14, "y": 3, "size": 2},
+    {"type": "grease", "x": 2.4, "y": 9.8, "size": 2}
+  ],
+  "lights": [
+    {"type": "fire", "x": 3, "y": 6.8, "radius": 3},
+    {"type": "torch", "x": 8, "y": 4, "radius": 3},
+    {"type": "torch", "x": 13, "y": 10, "radius": 3}
+  ],
+  "labels": [
+    {"x": 5.2, "y": 3.2, "text": "1", "kind": "number"},
+    {"x": 13.2, "y": 4.4, "text": "2", "kind": "number"},
+    {"x": 3.8, "y": 8.8, "text": "3", "kind": "number"},
+    {"x": 9.2, "y": 8.8, "text": "4", "kind": "number"},
+    {"x": 14.8, "y": 9.2, "text": "5", "kind": "number"},
+    {"x": 8.6, "y": 7.2, "text": "6", "kind": "number"},
+    {"x": 16.8, "y": 5.2, "text": "7", "kind": "number"},
+    {"x": 15.2, "y": 11.2, "text": "Na wieżę", "kind": "text", "size": 10, "dm_only": false},
+    {"x": 18.4, "y": 3.2, "text": "Morze", "kind": "text", "size": 10, "dm_only": false}
+  ],
+  "notes": [
+    {"x": 0.3, "y": 13.5, "text": "Zapadnia (6): Thieves' Tools DC 15 albo Athletics DC 17. Skrytka (7): Investigation DC 15.", "dm_only": true}
+  ]
+}

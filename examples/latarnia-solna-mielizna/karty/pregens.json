@@ -1,0 +1,484 @@
+{
+  "characters": [
+    {
+      "id": "kael-dorn",
+      "name": "Kael Dorn",
+      "class_level": "Fighter 3 (Battle Master)",
+      "level": 3,
+      "race": "Human",
+      "background": "Soldier",
+      "alignment": "Lawful Good",
+      "xp": "900",
+      "abilities": {
+        "str": 16,
+        "dex": 14,
+        "con": 16,
+        "int": 10,
+        "wis": 12,
+        "cha": 9
+      },
+      "saves": [
+        "str",
+        "con"
+      ],
+      "skills": [
+        "athletics",
+        "intimidation",
+        "perception",
+        "survival"
+      ],
+      "expertise": [],
+      "ac": 18,
+      "initiative": "+2",
+      "speed": "30 ft",
+      "hp": 31,
+      "hit_dice": "3d10",
+      "hit_die": 10,
+      "attacks": [
+        {
+          "name": "Longsword",
+          "bonus": "+5",
+          "damage": "1d8+3 slashing",
+          "notes": "versatile 1d10+3"
+        },
+        {
+          "name": "Heavy crossbow",
+          "bonus": "+4",
+          "damage": "1d10+2 piercing",
+          "notes": "range 100/400"
+        },
+        {
+          "name": "Unarmed strike",
+          "bonus": "+5",
+          "damage": "1 bludgeoning"
+        }
+      ],
+      "features": "SECOND WIND (1/rest, bonus action): odzyskujesz 1d10+3 HP.\nACTION SURGE (1/rest): wykonujesz jedną dodatkową akcję w swojej turze.\nBATTLE MASTER: 4d8 superiority dice; Trip Attack, Precision Attack, Riposte; save DC 13.\nFIGHTING STYLE — DEFENSE: +1 AC, gdy nosisz zbroję.\nHUMAN: +1 do wszystkich cech; jeden dodatkowy język.",
+      "feat_traits": "SECOND WIND (1/rest): bonus action, odzyskujesz 1d10+3 HP.\nACTION SURGE (1/rest): jedna dodatkowa akcja.\nBATTLE MASTER: 4d8 superiority dice; Trip Attack, Precision Attack, Riposte; save DC 13.\nFIGHTING STYLE — DEFENSE: +1 AC.\nHUMAN: +1 do wszystkich cech; dodatkowy język.",
+      "proficiencies": "Zbroje: lekkie, średnie, ciężkie, tarcze.\nBroń: prosta, wojskowa.\nNarzędzia: kości, pojazdy (lądowe).\nSaves: STR, CON.\nSkills: Athletics, Intimidation, Perception, Survival.\nJęzyki: Common, Dwarvish.",
+      "equipment": "Kolczuga, tarcza, longsword, heavy crossbow + 20 bełtów, explorer's pack, odznaka żołnierza, kości, 15 gp, srebrna odznaka straży.",
+      "personality_traits": "Rozwiązuję problemy twarzą w twarz. Prostota jest najlepszą drogą do sukcesu. Nigdy nie zostawiam towarzysza.",
+      "ideals": "Obowiązek. Robię to, co muszę, i słucham sprawiedliwej władzy. (Lawful)",
+      "bonds": "Oddałbym życie za ludzi, z którymi służyłem.",
+      "flaws": "Nie szanuję ludzi, którzy nie udowodnili, że są wojownikami.",
+      "backstory": "Kael służył w straży portowej, dopóki nocny patrol nie zniknął na solnych mieliznach. Był jedynym ocalałym i nie mówi o tym, co widział. Teraz najmuje się jako ochroniarz i szuka tego, co zabrało jego drużynę.\n\nWygląd: barczysty, z krótko ostrzyżonym siwym włosem i blizną na szczęce. Nosi praktyczną, zadbaną zbroję; tarcza zawsze jest pod ręką.",
+      "allies": "Weterani straży portowej; jednooki kwatermistrz, który jest mu winien przysługę; młodsza siostra, urzędniczka w komorze celnej.",
+      "faction": "Harbor Watch (former)",
+      "age": "34",
+      "height": "6 ft 1 in",
+      "weight": "210 lb",
+      "eyes": "Grey",
+      "skin": "Tanned",
+      "hair": "Grey, cropped",
+      "treasure": "15 gp; srebrna odznaka straży (5 gp); list od siostry.",
+      "coins": {
+        "gp": "15",
+        "sp": "8"
+      }
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "class_level": "Rogue 3 (Thief)",
+      "level": 3,
+      "race": "Lightfoot Halfling",
+      "background": "Urchin",
+      "alignment": "Chaotic Good",
+      "xp": "900",
+      "abilities": {
+        "str": 8,
+        "dex": 17,
+        "con": 14,
+        "int": 12,
+        "wis": 12,
+        "cha": 12
+      },
+      "saves": [
+        "dex",
+        "int"
+      ],
+      "skills": [
+        "acrobatics",
+        "deception",
+        "insight",
+        "investigation",
+        "perception",
+        "sleight_of_hand",
+        "stealth"
+      ],
+      "expertise": [
+        "stealth",
+        "sleight_of_hand"
+      ],
+      "ac": 15,
+      "initiative": "+3",
+      "speed": "25 ft",
+      "hp": 24,
+      "hit_dice": "3d8",
+      "hit_die": 8,
+      "attacks": [
+        {
+          "name": "Shortsword",
+          "bonus": "+5",
+          "damage": "1d6+3 piercing",
+          "notes": "finesse"
+        },
+        {
+          "name": "Hand crossbow",
+          "bonus": "+5",
+          "damage": "1d6+3 piercing",
+          "notes": "range 30/120"
+        },
+        {
+          "name": "Dagger",
+          "bonus": "+5",
+          "damage": "1d4+3 piercing",
+          "notes": "finesse, thrown 20/60"
+        }
+      ],
+      "features": "SNEAK ATTACK 2d6: raz na turę, gdy masz advantage lub sojusznik jest w 5 ft. od celu.\nCUNNING ACTION: Dash, Disengage albo Hide jako bonus action.\nFAST HANDS: narzędzia złodzieja albo Sleight of Hand jako bonus action; użycie przedmiotu jako bonus action.\nSECOND-STORY WORK: wspinaczka nie kosztuje dodatkowego ruchu; skok +DEX mod.\nHALFLING: Lucky (reroll 1 na d20), Brave (advantage vs frightened), Halfling Nimbleness, Naturally Stealthy (ukrycie za istotą o rozmiar większą).\nTHIEVES' CANT.",
+      "feat_traits": "SNEAK ATTACK 2d6 (advantage lub sojusznik w 5 ft.).\nCUNNING ACTION: Dash, Disengage, Hide jako bonus action.\nFAST HANDS, SECOND-STORY WORK.\nHALFLING: Lucky, Brave, Nimbleness, Naturally Stealthy.\nEXPERTISE: Stealth +7, Sleight of Hand +5, Thieves' Tools +7.\nTHIEVES' CANT.",
+      "proficiencies": "Zbroje: lekkie.\nBroń: prosta, hand crossbow, rapier, shortsword.\nNarzędzia: thieves' tools, disguise kit, forgery kit.\nSaves: DEX, INT.\nSkills: Acrobatics, Deception, Insight, Investigation, Perception, Sleight of Hand, Stealth.\nExpertise: Stealth, Sleight of Hand.\nJęzyki: Common, Halfling, Thieves' Cant.",
+      "equipment": "Studded leather, shortsword, hand crossbow + 20 bełtów, thieves' tools, burglar's pack, disguise kit, skradziony solny token, 25 gp.",
+      "personality_traits": "Chowam do kieszeni wszystko, co nie jest przybite, a potem mam wyrzuty sumienia. Zawsze znam drogę ucieczki.",
+      "ideals": "Wolność. Łańcuchy są dla tych, którzy na nie zasłużyli. (Chaotic)",
+      "bonds": "Ukradłam coś, czego nie powinnam, i teraz to szepcze moje imię. Muszę to naprawić.",
+      "flaws": "Nie potrafię oprzeć się zamkniętym drzwiom ani dobremu kłamstwu.",
+      "backstory": "Nyx wychowała się w zaułkach Saltport, biegając z poleceniami dla tego, kto płacił. Pewne zlecenie zawiodło ją do gabinetu Radcy Harka, gdzie zabrała pokryty solą token. Od tamtej pory śni o utopionym mężczyźnie, który woła ją po imieniu. Chce zwrócić token i uwolnić się od klątwy — albo sprzedać go komuś, kto na nią zasługuje.\n\nWygląd: niska nawet jak na niziołka, ciemne loki, zwinne dłonie, płaszcz z mnóstwem kieszeni.",
+      "allies": "Fence o imieniu Marrow; banda dzieciaków z ulicy, które są jej winne; urzędnik Harka, który nie wie, że został okradziony.",
+      "faction": "None (Saltport urchins)",
+      "age": "23",
+      "height": "3 ft 2 in",
+      "weight": "38 lb",
+      "eyes": "Amber",
+      "skin": "Olive",
+      "hair": "Black curls",
+      "treasure": "25 gp; skradziony solny token (cursed); komplet fałszywych kości.",
+      "coins": {
+        "gp": "25",
+        "sp": "4"
+      }
+    },
+    {
+      "id": "elowen-starfall",
+      "name": "Elowen Starfall",
+      "class_level": "Wizard 3 (Evocation)",
+      "level": 3,
+      "race": "High Elf",
+      "background": "Sage",
+      "alignment": "Neutral",
+      "xp": "900",
+      "abilities": {
+        "str": 8,
+        "dex": 16,
+        "con": 14,
+        "int": 16,
+        "wis": 12,
+        "cha": 8
+      },
+      "saves": [
+        "int",
+        "wis"
+      ],
+      "skills": [
+        "arcana",
+        "history",
+        "insight",
+        "perception"
+      ],
+      "expertise": [],
+      "ac": 13,
+      "initiative": "+3",
+      "speed": "30 ft",
+      "hp": 20,
+      "hit_dice": "3d6",
+      "hit_die": 6,
+      "attacks": [
+        {
+          "name": "Fire Bolt",
+          "bonus": "+5",
+          "damage": "1d10 fire",
+          "notes": "cantrip, range 120 ft."
+        },
+        {
+          "name": "Dagger",
+          "bonus": "+5",
+          "damage": "1d4+3 piercing",
+          "notes": "finesse, thrown 20/60"
+        },
+        {
+          "name": "Burning Hands",
+          "bonus": "DC 13",
+          "damage": "3d6 fire",
+          "notes": "15-ft. cone; half on save"
+        }
+      ],
+      "features": "ARCANE RECOVERY (1/day, short rest): odzyskujesz slots o łącznym poziomie równym połowie poziomu wizarda (zaokrąglenie w górę).\nEVOCATION SAVANT: kopiujesz zaklęcia evocation za połowę czasu/kosztu.\nSCULPT SPELLS: chronisz do 3 sojuszników w obszarze swojego evocation AoE.\nHIGH ELF: Darkvision 60 ft., Keen Senses (Perception), Fey Ancestry, Trance, Elf Weapon Training, cantrip Mage Hand, dodatkowy język.\nSPELLBOOK: 6 zaklęć 1. poziomu i 2 zaklęcia 2. poziomu; przygotowujesz 6.",
+      "feat_traits": "ARCANE RECOVERY (1/day): odzyskujesz slots na short rest.\nEVOCATION SAVANT; SCULPT SPELLS (do 3 sojuszników bezpiecznych w evocation AoE).\nHIGH ELF: Darkvision, Keen Senses, Fey Ancestry, Trance, Elf Weapon Training, Mage Hand, dodatkowy język.\nSPELLCASTING: INT; save DC 13; attack +5; slots 1st 4, 2nd 2.",
+      "proficiencies": "Zbroje: brak.\nBroń: daggers, darts, slings, quarterstaffs, light crossbows, longsword, shortsword, shortbow, longbow.\nNarzędzia: brak.\nSaves: INT, WIS.\nSkills: Arcana, History, Insight, Perception.\nJęzyki: Common, Elvish, Draconic, Celestial.",
+      "equipment": "Spellbook, kryształowy arcane focus, dagger, szaty, explorer's pack, 20 gp, zapieczętowany list od mentora, lupa.",
+      "personality_traits": "Mam teorię na wszystko i wyjaśniam ją, nawet gdy nikt nie pyta. Notuję wszystko, także ludzi.",
+      "ideals": "Wiedza. Droga do władzy i rozwoju wiedzie przez wiedzę. (Neutral)",
+      "bonds": "Mój mentor zniknął, badając Matkę Soli. Dokończę jego pracę, choćby miało to wiele kosztować.",
+      "flaws": "Łatwo rozprasza mnie ciekawa zagadka, nawet gdy przypływ się podnosi.",
+      "backstory": "Elowen jest uczoną morskich legend. Jej mentor, profesor Alaric Vane, zniknął trzy miesiące temu, badając zatopioną kapliczkę pod starą latarnią. W ostatnim liście wspomina perłę, która „pamięta imiona”. Elowen chce ją zbadać — i udowodnić, że miała rację.\n\nWygląd: wysoka i szczupła, srebrnobiałe włosy, poplamione atramentem palce, płaszcz pełen tubek na zwoje.",
+      "allies": "Uniwersytet w Saltport; rywal profesora Vane'a, który chętnie zobaczy jej porażkę; brak familiara (na razie).",
+      "faction": "University of Saltport",
+      "age": "127",
+      "height": "5 ft 10 in",
+      "weight": "135 lb",
+      "eyes": "Silver",
+      "skin": "Pale",
+      "hair": "Silver-white",
+      "treasure": "20 gp; zapieczętowany list; lupa; spellbook.",
+      "coins": {
+        "gp": "20"
+      },
+      "spellcasting": {
+        "class": "Wizard 3",
+        "ability": "INT",
+        "save_dc": 13,
+        "attack_bonus": "+5",
+        "cantrips": [
+          "Fire Bolt",
+          "Mage Hand",
+          "Minor Illusion"
+        ],
+        "spells": {
+          "1": [
+            "Burning Hands",
+            "Shield",
+            "Sleep",
+            "Detect Magic (R)",
+            "Find Familiar (R)",
+            "Thunderwave"
+          ],
+          "2": [
+            "Misty Step",
+            "Web"
+          ]
+        },
+        "slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "keep_spell_page": true
+    },
+    {
+      "id": "brat-tomas",
+      "name": "Br. Tomas",
+      "class_level": "Cleric 3 (Life Domain)",
+      "level": 3,
+      "race": "Human",
+      "background": "Acolyte",
+      "alignment": "Lawful Good",
+      "xp": "900",
+      "abilities": {
+        "str": 14,
+        "dex": 10,
+        "con": 15,
+        "int": 10,
+        "wis": 16,
+        "cha": 12
+      },
+      "saves": [
+        "wis",
+        "cha"
+      ],
+      "skills": [
+        "insight",
+        "medicine",
+        "religion",
+        "persuasion"
+      ],
+      "expertise": [],
+      "ac": 18,
+      "initiative": "+0",
+      "speed": "30 ft",
+      "hp": 24,
+      "hit_dice": "3d8",
+      "hit_die": 8,
+      "attacks": [
+        {
+          "name": "Mace",
+          "bonus": "+4",
+          "damage": "1d6+2 bludgeoning"
+        },
+        {
+          "name": "Sacred Flame",
+          "bonus": "DC 13",
+          "damage": "1d8 radiant",
+          "notes": "cantrip, 60 ft., no cover benefit"
+        },
+        {
+          "name": "Guiding Bolt",
+          "bonus": "+5",
+          "damage": "4d6 radiant",
+          "notes": "1st-level; next attack has advantage"
+        }
+      ],
+      "features": "DIVINE DOMAIN — LIFE: bonus spells (Bless, Cure Wounds, Lesser Restoration, Spiritual Weapon); Disciple of Life (healing spells restore +2 + spell level HP).\nCHANNEL DIVINITY (1/short rest): Turn Undead (DC 13), Preserve Life (restore 15 HP divided among creatures at half HP or less).\nSPELLCASTING: WIS; save DC 13; attack +5; slots 1st 4, 2nd 2.\nHUMAN: +1 do wszystkich cech; dodatkowy język.",
+      "feat_traits": "LIFE DOMAIN: Disciple of Life; domain spells Bless, Cure Wounds, Lesser Restoration, Spiritual Weapon.\nCHANNEL DIVINITY (1/short rest): Turn Undead (DC 13), Preserve Life (15 HP).\nSPELLCASTING: WIS; save DC 13; attack +5; slots 1st 4, 2nd 2.\nHUMAN: +1 do wszystkich cech; dodatkowy język.",
+      "proficiencies": "Zbroje: lekkie, średnie, ciężkie, tarcze.\nBroń: prosta.\nNarzędzia: brak.\nSaves: WIS, CHA.\nSkills: Insight, Medicine, Religion, Persuasion.\nJęzyki: Common, Celestial, Dwarvish.",
+      "equipment": "Kolczuga, tarcza, mace, holy symbol (mały mosiężny dzwon), priest's pack, 15 gp, modlitewnik z zasuszonym solnym kwiatem.",
+      "personality_traits": "Widzę w ludziach dobro, nawet gdy próbują mnie utopić. Cytuję pismo w najmniej odpowiednich momentach.",
+      "ideals": "Współczucie. Muszę pomagać tym, którzy nie potrafią pomóc sobie. (Good)",
+      "bonds": "Świątynia wysłała mnie, bym poświęcił wrak. Nie wrócę, dopóki tego nie zrobię.",
+      "flaws": "Zbyt łatwo ufam władzy, zwłaszcza gdy nosi czysty płaszcz.",
+      "backstory": "Tomas jest młodym kapłanem Dawnfathera, przydzielonym do błogosławienia utopionych w Saltport. Wierzy, że latarniczka jest ofiarą, nie złoczyńcą, i chce uratować jej duszę. Jego wiara zachwiała się od tego, co zobaczył w wodzie.\n\nWygląd: krzepki, opalony, z dobrymi oczami i wyszczerbionym zębem. Nosi zbroję jak roboczy płaszcz.",
+      "allies": "Świątynia Dawnfathera; starszy kapłan, który uważa go za naiwnego; siostra, która prowadzi kuchnię dla ubogich w Saltport.",
+      "faction": "Temple of the Dawnfather",
+      "age": "26",
+      "height": "5 ft 11 in",
+      "weight": "190 lb",
+      "eyes": "Brown",
+      "skin": "Sunburned",
+      "hair": "Brown, short",
+      "treasure": "15 gp; mosiężny dzwon; modlitewnik.",
+      "coins": {
+        "gp": "15"
+      },
+      "spellcasting": {
+        "class": "Cleric 3",
+        "ability": "WIS",
+        "save_dc": 13,
+        "attack_bonus": "+5",
+        "cantrips": [
+          "Guidance",
+          "Sacred Flame",
+          "Thaumaturgy"
+        ],
+        "spells": {
+          "1": [
+            "Bless",
+            "Cure Wounds",
+            "Healing Word",
+            "Guiding Bolt",
+            "Shield of Faith"
+          ],
+          "2": [
+            "Lesser Restoration",
+            "Spiritual Weapon"
+          ]
+        },
+        "slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "keep_spell_page": true
+    },
+    {
+      "id": "liora-vane",
+      "name": "Liora Vane",
+      "class_level": "Bard 3 (College of Lore)",
+      "level": 3,
+      "race": "Half-Elf",
+      "background": "Entertainer",
+      "alignment": "Chaotic Neutral",
+      "xp": "900",
+      "abilities": {
+        "str": 8,
+        "dex": 15,
+        "con": 14,
+        "int": 12,
+        "wis": 10,
+        "cha": 17
+      },
+      "saves": [
+        "dex",
+        "cha"
+      ],
+      "skills": [
+        "acrobatics",
+        "deception",
+        "insight",
+        "investigation",
+        "perception",
+        "performance",
+        "persuasion",
+        "sleight_of_hand"
+      ],
+      "expertise": [
+        "persuasion",
+        "performance"
+      ],
+      "ac": 14,
+      "initiative": "+2",
+      "speed": "30 ft",
+      "hp": 24,
+      "hit_dice": "3d8",
+      "hit_die": 8,
+      "attacks": [
+        {
+          "name": "Rapier",
+          "bonus": "+4",
+          "damage": "1d8+2 piercing",
+          "notes": "finesse"
+        },
+        {
+          "name": "Dagger",
+          "bonus": "+4",
+          "damage": "1d4+2 piercing",
+          "notes": "finesse, thrown 20/60"
+        },
+        {
+          "name": "Vicious Mockery",
+          "bonus": "DC 13",
+          "damage": "1d4 psychic",
+          "notes": "cantrip; target has disadvantage on next attack"
+        }
+      ],
+      "features": "BARDIC INSPIRATION (3/rest, d6): bonus action; istota dodaje 1d6 do jednego ability check, attack roll lub saving throw.\nJACK OF ALL TRADES: dodaj połowę proficiency do ability checks, które nie używają proficiency.\nSONG OF REST (d6): sojusznicy wydający Hit Dice podczas short rest odzyskują dodatkowe HP.\nCUTTING WORDS: reaction; wydaj Bardic Inspiration, by obniżyć attack roll, ability check lub damage roll.\nBONUS PROFICIENCIES (Lore): trzy umiejętności.\nSPELLCASTING: CHA; save DC 13; attack +5; slots 1st 4, 2nd 2.\nHALF-ELF: Darkvision 60 ft., Fey Ancestry, Skill Versatility.",
+      "feat_traits": "BARDIC INSPIRATION (3/rest, d6).\nJACK OF ALL TRADES; SONG OF REST (d6).\nCUTTING WORDS (Lore).\nEXPERTISE: Persuasion +5, Performance +5.\nSPELLCASTING: CHA; save DC 13; attack +5; slots 1st 4, 2nd 2.\nHALF-ELF: Darkvision, Fey Ancestry, Skill Versatility.",
+      "proficiencies": "Zbroje: lekkie.\nBroń: prosta, hand crossbow, longsword, rapier, shortsword.\nNarzędzia: lute, flute, disguise kit.\nSaves: DEX, CHA.\nSkills: Acrobatics, Deception, Insight, Investigation, Perception, Performance, Persuasion, Sleight of Hand.\nExpertise: Persuasion, Performance.\nJęzyki: Common, Elvish, Infernal.",
+      "equipment": "Studded leather, rapier, dagger, lute, entertainer's pack, disguise kit, śpiewnik szant, 20 gp.",
+      "personality_traits": "Nie spotkałam ciszy, której nie potrafiłabym wypełnić. Zbieram historie jak inni monety.",
+      "ideals": "Piękno. Świat jest pieśnią, a ja zamierzam śpiewać jej dobre części. (Chaotic)",
+      "bonds": "Mój patron chce odzyskać zaginioną szantę Matki Soli. Chcę ją usłyszeć, zanim umrę.",
+      "flaws": "Wystąpię dla każdego, nawet dla morskiej wiedźmy, jeśli publiczność jest dość ciekawa.",
+      "backstory": "Liora jest wędrowną bardką i kolekcjonerką nadmorskich pieśni. Jej patron, fey władczyni płycizn, ofiarował jej piękną lutnię w zamian za melodię, której nikt żywy nie pamięta. Liora wytropiła pieśń do latarni — i do utopionego chóru, który śpiewa ją każdej nocy.\n\nWygląd: szybki uśmiech, miedziana skóra, ciemne włosy z siwymi pasmami, płaszcz obszyty muszlami i wstążkami.",
+      "allies": "Jej patron (zawodny); trupa aktorska w Saltport; urzędnik celny, który uwielbia jej pieśni.",
+      "faction": "None (independent performer)",
+      "age": "29",
+      "height": "5 ft 7 in",
+      "weight": "130 lb",
+      "eyes": "Green",
+      "skin": "Copper",
+      "hair": "Dark with silver streaks",
+      "treasure": "20 gp; piękna lutnia (50 gp); śpiewnik szant; muszlowy wisiorek.",
+      "coins": {
+        "gp": "20",
+        "sp": "10"
+      },
+      "spellcasting": {
+        "class": "Bard 3",
+        "ability": "CHA",
+        "save_dc": 13,
+        "attack_bonus": "+5",
+        "cantrips": [
+          "Vicious Mockery",
+          "Minor Illusion"
+        ],
+        "spells": {
+          "1": [
+            "Charm Person",
+            "Dissonant Whispers",
+            "Healing Word",
+            "Faerie Fire"
+          ],
+          "2": [
+            "Suggestion",
+            "Heat Metal"
+          ]
+        },
+        "slots": {
+          "1": 4,
+          "2": 2
+        }
+      },
+      "keep_spell_page": true
+    }
+  ]
+}

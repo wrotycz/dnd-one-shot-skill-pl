@@ -1,0 +1,80 @@
+{
+  "characters": [
+    {
+      "id": "kael-dorn",
+      "name": "Kael Dorn",
+      "class_level": "Fighter 3 (Battle Master)",
+      "level": 3,
+      "race": "Human",
+      "background": "Soldier",
+      "alignment": "Lawful Good",
+      "xp": "900",
+      "abilities": {
+        "str": 16,
+        "dex": 14,
+        "con": 16,
+        "int": 10,
+        "wis": 12,
+        "cha": 9
+      },
+      "saves": [
+        "str",
+        "con"
+      ],
+      "skills": [
+        "athletics",
+        "intimidation",
+        "perception",
+        "survival"
+      ],
+      "expertise": [],
+      "ac": 18,
+      "initiative": "+2",
+      "speed": "30 ft",
+      "hp": 31,
+      "hit_dice": "3d10",
+      "hit_die": 10,
+      "attacks": [
+        {
+          "name": "Longsword",
+          "bonus": "+5",
+          "damage": "1d8+3 slashing",
+          "notes": "versatile 1d10+3"
+        },
+        {
+          "name": "Heavy crossbow",
+          "bonus": "+4",
+          "damage": "1d10+2 piercing",
+          "notes": "range 100/400"
+        },
+        {
+          "name": "Unarmed strike",
+          "bonus": "+5",
+          "damage": "1 bludgeoning"
+        }
+      ],
+      "features": "SECOND WIND (1/rest, bonus action): odzyskujesz 1d10+3 HP.\nACTION SURGE (1/rest): wykonujesz jedną dodatkową akcję w swojej turze.\nBATTLE MASTER: 4d8 superiority dice; Trip Attack, Precision Attack, Riposte; save DC 13.\nFIGHTING STYLE — DEFENSE: +1 AC, gdy nosisz zbroję.\nHUMAN: +1 do wszystkich cech; jeden dodatkowy język.",
+      "feat_traits": "SECOND WIND (1/rest): bonus action, odzyskujesz 1d10+3 HP.\nACTION SURGE (1/rest): jedna dodatkowa akcja.\nBATTLE MASTER: 4d8 superiority dice; Trip Attack, Precision Attack, Riposte; save DC 13.\nFIGHTING STYLE — DEFENSE: +1 AC.\nHUMAN: +1 do wszystkich cech; dodatkowy język.",
+      "proficiencies": "Zbroje: lekkie, średnie, ciężkie, tarcze.\nBroń: prosta, wojskowa.\nNarzędzia: kości, pojazdy (lądowe).\nSaves: STR, CON.\nSkills: Athletics, Intimidation, Perception, Survival.\nJęzyki: Common, Dwarvish.",
+      "equipment": "Kolczuga, tarcza, longsword, heavy crossbow + 20 bełtów, explorer's pack, odznaka żołnierza, kości, 15 gp, srebrna odznaka straży.",
+      "personality_traits": "Rozwiązuję problemy twarzą w twarz. Prostota jest najlepszą drogą do sukcesu. Nigdy nie zostawiam towarzysza.",
+      "ideals": "Obowiązek. Robię to, co muszę, i słucham sprawiedliwej władzy. (Lawful)",
+      "bonds": "Oddałbym życie za ludzi, z którymi służyłem.",
+      "flaws": "Nie szanuję ludzi, którzy nie udowodnili, że są wojownikami.",
+      "backstory": "Kael służył w straży portowej, dopóki nocny patrol nie zniknął na solnych mieliznach. Był jedynym ocalałym i nie mówi o tym, co widział. Teraz najmuje się jako ochroniarz i szuka tego, co zabrało jego drużynę.\n\nWygląd: barczysty, z krótko ostrzyżonym siwym włosem i blizną na szczęce. Nosi praktyczną, zadbaną zbroję; tarcza zawsze jest pod ręką.",
+      "allies": "Weterani straży portowej; jednooki kwatermistrz, który jest mu winien przysługę; młodsza siostra, urzędniczka w komorze celnej.",
+      "faction": "Harbor Watch (former)",
+      "age": "34",
+      "height": "6 ft 1 in",
+      "weight": "210 lb",
+      "eyes": "Grey",
+      "skin": "Tanned",
+      "hair": "Grey, cropped",
+      "treasure": "15 gp; srebrna odznaka straży (5 gp); list od siostry.",
+      "coins": {
+        "gp": "15",
+        "sp": "8"
+      }
+    }
+  ]
+}
