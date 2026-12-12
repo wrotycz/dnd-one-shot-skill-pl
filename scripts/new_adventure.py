@@ -73,6 +73,21 @@ def main() -> int:
         ),
         encoding="utf-8",
     )
+    (target / "mapy-bitewne.json").write_text(
+        json.dumps(
+            {
+                "title": f"Mapy bitewne — {args.title}",
+                "subtitle": "Plansze do starć 1 cal = 1 kratka = 5 stóp.",
+                "kind": "battle",
+                "scale_note": "DRUKUJ W 100% — 1 kratka = 1 cal = 5 stóp",
+                "maps": [],
+                "briefing": [],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     (target / "bookmarks.json").write_text(
         json.dumps(
             {
@@ -103,9 +118,12 @@ def main() -> int:
                 "output": "przygoda.pdf",
                 "map_manifest": "mapy.json",
                 "map_output": "mapy.pdf",
+                "battle_map_manifest": "mapy-bitewne.json",
+                "battle_map_output": "mapy-bitewne.pdf",
                 "pregens": "karty/pregens.json",
                 "bookmarks": "bookmarks.json",
                 "skip_maps": False,
+                "skip_battle_maps": False,
                 "skip_sheets": False,
             },
             ensure_ascii=False,
@@ -135,7 +153,8 @@ albo bezpośrednio:
 ## Pliki
 
 - `przygoda.html` — treść książki przygody (szablon z placeholdera `{{{{...}}}}`).
-- `mapy.json` — manifest map; SVG w `mapy/`.
+- `mapy.json` — manifest map taktycznych; SVG w `mapy/`.
+- `mapy-bitewne.json` — manifest plansz bitewnych 1 cal = 1 kratka; SVG w `mapy/`, briefing DM w JSON.
 - `karty/pregens.json` — dane postaci; wypełnione karty PDF trafią do `karty/`.
 - `materialy/` — handouty, obrazy, dodatkowe pliki.
 - `bookmarks.json` — zakładki PDF.
@@ -144,18 +163,22 @@ albo bezpośrednio:
 
 - Język: polski + angielskie terminy mechaniczne (AC, HP, CR, saving throw).
 - Karty: oficjalny arkusz WotC 5e (2014), wypełniony, edytowalny; domyślnie bez portretów.
-- Mapy: 1 kratka = 5 stóp; wersja DM i dla graczy.
+- Mapy taktyczne: 1 kratka = 5 stóp; wersja DM i dla graczy.
+- Mapy bitewne: 1 cal = 1 kratka = 5 stóp; czyste strony graczy do druku + briefing DM.
 """,
         encoding="utf-8",
     )
     (target / "mapy" / "README.txt").write_text(
         "Wrzuć tutaj pliki SVG (wersja DM i graczy) oraz opisz je w ../mapy.json.\n"
-        "Możesz wygenerować mapę z JSON: scripts/make_map.py --spec plik.json --out plik.svg --mode dm\n",
+        "Plansze bitewne 1 cal = 1 kratka opisz w ../mapy-bitewne.json (kind: battle, maps, briefing).\n"
+        "Możesz wygenerować mapę z JSON: scripts/make_map.py --spec plik.json --out plik.svg --mode dm\n"
+        "Dla plansz bitewnych ustaw inches_per_square = 1.0, grid_style = battle i print = true.\n"
+        "Przeszkody w trybie battle są snapowane do pełnych kratek (min. 1x1); beczka zajmuje całe pole 5x5 stóp.\n",
         encoding="utf-8",
     )
 
     print(f"Utworzono: {target}")
-    print("Następny krok: wypełnij przygoda.html, mapy.json i karty/pregens.json.")
+    print("Następny krok: wypełnij przygoda.html, mapy.json, mapy-bitewne.json i karty/pregens.json.")
     return 0
 
 

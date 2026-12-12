@@ -103,3 +103,5 @@ SIŁ 16 (+3) ZRĘ 13 (+1) BUD 15 (+2) INT 12 (+1) MĄD 12 (+1) CHA 16 (+3)
 - Jak wygląda rytm: 3 spotkania, 2 short resty, finał z 3 rozwiązaniami.
 
 Otwórz `examples/latarnia-solna-mielizna/przygoda.html`, żeby zobaczyć pełny tekst, i `mapy/mapa-3.json`, żeby zobaczyć projekt zbiornika.
+
+> Przykład pochodzi z wcześniejszej wersji skilla i nie zawiera pakietu map bitewnych. Nowe przygody powinny dodać osobne plansze 1 cal = 1 kratka dla każdego większego starcia — zasady i checklistę znajdziesz w `03-map-design.md`.

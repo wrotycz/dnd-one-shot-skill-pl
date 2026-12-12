@@ -302,7 +302,7 @@ def fill_page_one(page: "pymupdf.Page", data: dict[str, Any], level: int, pb: in
         sizes[field] = 7.2
     sizes.update(data.get("font_sizes", {}))
 
-    checks = {field for ability_key, field, _ in SAVES if ability_key in saves}
+    checks = {checkbox for ability_key, _, checkbox in SAVES if ability_key in saves}
     checks |= {field for skill_key, _, _, field in SKILLS if skill_key in skills}
 
     filled = 0

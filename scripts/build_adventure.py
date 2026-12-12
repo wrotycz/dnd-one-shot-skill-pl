@@ -33,6 +33,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Zbuduj paczkę jednostrzału (PDF + mapy + karty)")
     parser.add_argument("adventure", help="Folder przygody (z adventure.json)")
     parser.add_argument("--skip-maps", action="store_true")
+    parser.add_argument("--skip-battle-maps", action="store_true")
     parser.add_argument("--skip-sheets", action="store_true")
     parser.add_argument("--no-postprocess", action="store_true")
     parser.add_argument("--no-toc-update", action="store_true")
@@ -113,6 +114,17 @@ def main() -> int:
         else:
             print("Pominięto pakiet map: brak wpisów w mapy.json.")
 
+    # 2b. Battle map pack (1 inch per square, print-ready)
+    battle_manifest = adventure / config.get("battle_map_manifest", "mapy-bitewne.json")
+    battle_output = adventure / config.get("battle_map_output", "mapy-bitewne.pdf")
+    if not args.skip_battle_maps and not config.get("skip_battle_maps") and battle_manifest.is_file():
+        battle_config = load_json(battle_manifest, {"maps": []})
+        if battle_config.get("maps"):
+            run([SCRIPTS / "build_map_pack.py", "--manifest", battle_manifest,
+                 "--out", adventure / "mapy-bitewne.html", "--pdf", battle_output])
+        else:
+            print("Pominięto mapy bitewne: brak wpisów w mapy-bitewne.json.")
+
     # 3. Character sheets
     pregens_path = adventure / config.get("pregens", "karty/pregens.json")
     if not args.skip_sheets and not config.get("skip_sheets"):
@@ -136,6 +148,8 @@ def main() -> int:
     print(f"  książka: {pdf_path}")
     if (adventure / config.get("map_output", "mapy.pdf")).is_file():
         print(f"  mapy:    {adventure / config.get('map_output', 'mapy.pdf')}")
+    if battle_output.is_file():
+        print(f"  bitewne: {battle_output}")
     if (adventure / "karty").is_dir():
         sheets = sorted((adventure / "karty").glob("karta-*.pdf"))
         for sheet in sheets:

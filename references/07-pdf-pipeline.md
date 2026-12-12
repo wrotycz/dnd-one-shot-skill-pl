@@ -19,6 +19,11 @@ mapy/*.json ──► make_map.py ──► SVG DM / gracz
         ▼
 mapy.json ──► build_map_pack.py ──► mapy.html ──► mapy.pdf
 
+mapy/b*.json ──► make_map.py (1 cal/kratka) ──► SVG DM / gracz
+        │
+        ▼
+mapy-bitewne.json ──► build_map_pack.py (kind: battle) ──► mapy-bitewne.html ──► mapy-bitewne.pdf
+
 karty/pregens.json
         │
         ▼
@@ -64,12 +69,13 @@ Co robi:
 3. Jeśli TOC ma `class="toc-page"`, uruchamia pierwszy render, `update_toc.py`, drugi render.
 4. Dodaje stopki, metadane i zakładki.
 5. Renderuje `mapy.pdf` z manifestu.
-6. Wypełnia karty postaci.
-7. Wypisuje ścieżki.
+6. Jeśli istnieje `mapy-bitewne.json` (albo `battle_map_manifest` w `adventure.json`), renderuje `mapy-bitewne.pdf` w trybie battle: ciasne marginesy, strony graczy w 1 calu, strony DM referencyjne, briefing DM.
+7. Wypełnia karty postaci.
+8. Wypisuje ścieżki.
 
 Opcje:
 
-- `--skip-maps`, `--skip-sheets`,
+- `--skip-maps`, `--skip-battle-maps`, `--skip-sheets`,
 - `--no-postprocess`,
 - `--no-toc-update`,
 - `--allow-placeholders` (niezalecane).
@@ -127,6 +133,28 @@ HTML:
   --out "adventures\latarnia\mapy.html" `
   --pdf "adventures\latarnia\mapy.pdf"
 ```
+
+### Pakiet map bitewnych
+
+```powershell
+.\.claude\skills\dnd-one-shot\scripts\run.ps1 build_map_pack.py `
+  --manifest "adventures\latarnia\mapy-bitewne.json" `
+  --out "adventures\latarnia\mapy-bitewne.html" `
+  --pdf "adventures\latarnia\mapy-bitewne.pdf"
+```
+
+Manifest ma `"kind": "battle"`, mapy z `"player"` (opcjonalnie `"dm"`) i sekcję `"briefing"`. Strona gracza jest pełnostronicowa, w 1 calu na kratkę; strona DM ma notatki i może być pomniejszona. Intro zawiera próbę skali 1 cala. Plansze są generowane w trybie `print`: jasne tekstury posadzek, cienie pod meblami, mocna siatka i przeszkody zajmujące pełne kratki 5 × 5 stóp.
+
+Pakiety map numerują strony od 1 łącznie ze stroną intro, więc numer w stopce odpowiada indeksowi strony w PDF. Odwołania w książce („B1 — s. 3”) używają tego samego numeru.
+
+Sprawdzenie skali w gotowym PDF:
+
+```powershell
+# Odległość między liniami siatki powinna wynosić 72 pt = 1 cal.
+.\.claude\skills\dnd-one-shot\scripts\run.ps1 -c "import pymupdf; d=pymupdf.open(r'...\mapy-bitewne.pdf'); print(d[2].rect)"
+```
+
+Najpewniejsza kontrola: wydrukuj stronę 1 (próba skali) i zmierz kwadrat linijką.
 
 ### Karty
 
@@ -290,9 +318,10 @@ Wszystkie na licencji OFL. Pliki `OFL-*.txt` muszą zostać w folderze. `booklet
 ## Dystrybucja
 
 - `przygoda.pdf` — książka A4.
-- `mapy.pdf` — pakiet A4 poziomo.
+- `mapy.pdf` — pakiet map taktycznych A4 poziomo.
+- `mapy-bitewne.pdf` — plansze bitewne 1 cal = 1 kratka (strony graczy + DM + briefing).
 - `karty/*.pdf` — osobne karty.
-- `przygoda.html`, `mapy/*.json`, `karty/pregens.json` — źródła do edycji.
+- `przygoda.html`, `mapy/*.json`, `mapy-bitewne.json`, `karty/pregens.json` — źródła do edycji.
 - `README.md` — instrukcja dla użytkownika.
 
 Nie wysyłaj samych PDF-ów bez źródeł, jeśli użytkownik chce później zmieniać przygodę.

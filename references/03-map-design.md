@@ -260,6 +260,70 @@ Jeśli twoja mapa nie daje łotrowi żadnej osłony/zasłony, wojownikowi żadne
 - Błyszczą: bard, paladyn, kleryk; łotr podsłuchuje.
 - Uwaga: walka ma konsekwencje polityczne, nie tylko HP.
 
+## Mapy bitewne (1 cal = 1 kratka)
+
+Mapa taktyczna w książce służy do orientacji; mapa bitewna służy do **prowadzenia starcia figurkami**. To osobny produkt, nie ta sama mapa w większym formacie.
+
+### Wymagania twarde
+
+- **1 cal = 1 kratka = 5 stóp.** Skala musi być dokładna po wydruku. Strona A4 poziomo mieści planszę do ok. **11 × 7 kratek** przy 1 calu; większe plansze projektuj na A3 albo dziel na sceny.
+- **Plansza jest print-friendly i „mapowa”.** Jasne, lekkie tekstury posadzek (kamień, drewno, woda), bez ciężkich dekoracyjnych teł. Meble i przeszkody rysuj jak na oficjalnych mapach D&D: top-down, z cieniami, grubymi obrysami i rozpoznawalnymi symbolami (beczka, skrzynia, stół, klatka, ołtarz, studzienka). Ustaw `"print": true` (tryb battle domyślnie go włącza).
+- **Siatka jest mocna i czytelna.** Ma być ciemniejsza niż tło: `grid_style: "battle"` + `print: true` daje linie co 5 stóp i mocniejsze linie co 5 kratek. Nie chowaj siatki pod teksturami.
+- **Każda przeszkoda zajmuje co najmniej jedną pełną kratkę (5 × 5 stóp) i jest wyrównana do siatki.** Beczka to całe pole, nie mała ikonka w środku; skrzynia, filar, klatka i stół też zajmują pełne kratki. `make_map.py` w trybie battle przycina footprint do min. 1×1 i snapuje pozycje do kratek.
+- **Plansza gracza jest czysta:** bez numerów lokacji, pułapek, sekretów, zasięgu światła i notatek DM. Numery i pułapki trafiają na osobną stronę DM.
+- **Każda plansza ma 2+ trasy, 3+ osłony, 1+ wyniesienie, 1+ hazard, 1+ interakcję i cel inny niż „zabij wszystkich”.**
+- **Przeszkody muszą być jednoznaczne.** Gracz ma jednym spojrzeniem odróżnić: półosłonę, trzy czwarte osłony, trudny teren, wodę, ogień, kratę, dźwignię. Nie zostawiaj „dekoracji”, która wygląda jak osłona, ale nią nie jest.
+- **Rysuj jak na oficjalnej mapie D&D.** Beczka ma klepki i obręcze, skrzynia — deski i wzmocnienia, stół — blat i nogi, klatka — pręty i zamek, ołtarz — blok i runę. Meble i przeszkody dostają cień i gruby obrys; nie używaj abstrakcyjnych prostokątów, jeśli da się narysować przedmiot.
+- **Skala i próba druku.** Ustaw `inches_per_square: 1.0`, `scale_label: "5 ft (1 in)"` i dodaj próbę skali 1 cala na stronie intro pakietu. Ogień, woda i trudny teren mają wzór, nie tylko kolor.
+
+### Rozmieszczenie pomieszczeń i przeszkód
+
+Projektuj planszę jak poziom walki, nie jak rzut architektoniczny:
+
+1. **Najpierw ustaw cel starcia** (łódź, klatka, zawór, wyjście), potem trasy do niego. Cel ma być widoczny albo szybko odkrywalny.
+2. **Zapewnij dwie trasy** o różnym charakterze: krótka i niebezpieczna vs dłuższa i bezpieczna; otwarta vs osłonięta; górna vs dolna.
+3. **Rozstaw osłony co 3–6 kratek** wzdłuż głównych linii strzału. Łotr musi mieć osłonę w każdej rundzie; strzelec musi mieć linię, ale nie czystą.
+4. **Chokepoint zawsze z obejściem.** Drzwi, most, pomost czy korytarz mogą być wąskim gardłem, ale druga strona musi mieć skrót, flankę albo interakcję.
+5. **Wyniesienie ma sens tylko z linią widzenia i osłoną.** Galeria/pomost bez poręczy to pułapka dla wrogów; daj +5/+10 ft, poręcz jako półosłonę i schody/drabinę.
+6. **Hazard ma być uniknialny albo telegrafowany.** Woda, ogień, lód, żar, głęboka dziura — gracz musi wiedzieć, co ryzykuje, zanim wejdzie.
+7. **Interakcja zmienia układ sił**, nie jest ozdobą: dźwig przewraca ładunek, zawór zmienia teren, lampa oliwna rozprzestrzenia ogień, łańcuch uwalnia łódź, krata zamyka drogę.
+8. **Dystanse mają znaczenie.** Na planszy 1 cala 6 kratek to 30 stóp — typowy zasięg ruchu. Nie projektuj walki, w której cała drużyna zaczyna 12 kratek od wroga bez osłony.
+9. **Nie rób pustych sal.** Duża sala bez przeszkód to pole dla jednej taktyki. Wstaw filary, stoły, gruz, wodę, platformy — ale nie zatykaj wszystkiego.
+10. **Boss potrzebuje przestrzeni do cofania się i faz.** Zaplanuj trasę odwrotu, próg HP, w którym zmienia pozycję, i interakcję, którą może wykorzystać.
+
+### Okazje dla archetypów na planszy bitewnej
+
+- **Wojownik/barbarzyńca:** co najmniej jedno wąskie gardło do trzymania i jeden cel do obrony; szeroki pas do szarży; coś ciężkiego do przewrócenia.
+- **Łotr:** osłona/zasłona w zasięgu ruchu w każdej rundzie; trasa obejścia; zamek, klatka albo łańcuch do otwarcia.
+- **Czarodziej/zaklinacz:** linia widzenia na 2–3 skupiska wrogów; osłona, zza której może rzucać; hazard do zepchnięcia wroga.
+- **Kleryk/paladyn:** sojusznicy w promieniu aury; chokepoint do trzymania; ranny NPC lub cel do obrony.
+- **Bard:** przestrzeń do rozmowy przed walką; interakcja, którą może przejąć; osłona i pozycja, z której Cutting Words/inspiracja ma sens.
+- **Ranger/łucznik:** długa linia strzału, ale z osłonami; wyniesienie; możliwość zmiany pozycji.
+- **Druid/mnich:** pion, woda, roślinność, liny, dachy, filary; trasa ruchu, nie tylko jedna linia.
+
+### Format plików i build
+
+- Źródła plansz: `mapy/b1-*.json`, `b1-dm.svg`, `b1-player.svg` itd.
+- Manifest: `mapy-bitewne.json` z `"kind": "battle"`, listą `maps` (może mieć tylko `player`) i sekcją `briefing`.
+- Wynik: `mapy-bitewne.pdf` (strony graczy do druku + strony DM + briefing DM).
+- `build_adventure.py` buduje ten pakiet automatycznie, jeśli `mapy-bitewne.json` istnieje (albo gdy w `adventure.json` są klucze `battle_map_manifest` / `battle_map_output`).
+- `build_map_pack.py` w trybie battle używa ciasnych marginesów, żeby siatka 1 cala nie została przeskalowana. Strona DM może być pomniejszona — to materiał referencyjny, nie plansza do figurek.
+
+### Checklista planszy bitewnej
+
+- [ ] 1 cal = 1 kratka po wydruku 100%; na stronie intro jest próba skali.
+- [ ] Plansza gracza nie ma numerów, pułapek, sekretów ani notatek.
+- [ ] Tło/posadzki są jasne i print-friendly: lekkie tekstury kamienia/drewna/wody, bez ciężkich dekoracyjnych teł.
+- [ ] Meble i przeszkody są czytelne jak na oficjalnej mapie: top-down, z cieniami i grubymi obrysami.
+- [ ] Każda przeszkoda zajmuje co najmniej pełną kratkę 5 × 5 stóp i jest wyrównana do siatki (beczka = całe pole).
+- [ ] 2+ trasy; 3+ osłony; 1+ wyniesienie; 1+ hazard; 1+ interakcja.
+- [ ] Wąskie gardło ma obejście.
+- [ ] Łotr ma osłonę w każdej rundzie; caster ma linię; tank ma chokepoint lub cel do obrony.
+- [ ] Przeszkody są jednoznaczne i kontrastowe; woda/ogień/trudny teren mają wzór, nie tylko kolor.
+- [ ] Boss ma trasę odwrotu i fazę, w której zmienia plan.
+- [ ] Briefing DM podaje rozstawienie wrogów, cele, interakcje i okazje dla archetypów.
+- [ ] Strona DM ma tę samą planszę z numeracją/notatkami, ale nie jest wymagana do druku w 1 calu.
+
 ## Jak zapisywać mapę (JSON)
 
 `make_map.py` czyta JSON w układzie:
@@ -267,17 +331,29 @@ Jeśli twoja mapa nie daje łotrowi żadnej osłony/zasłony, wojownikowi żadne
 ```json
 {
   "title": "Parter latarni",
-  "subtitle": "Wersja DM. 1 kratka = 5 stóp.",
+  "subtitle": "Wersja DM. 1 cal = 1 kratka = 5 stóp.",
   "width": 20,
   "height": 14,
-  "inches_per_square": 0.5,
+  "inches_per_square": 1.0,
+  "scale_label": "5 ft (1 in)",
   "theme": "stone",
   "grid": true,
+  "grid_style": "battle",
+  "print": true,
+  "grid_clip": {"shape": "circle", "cx": 10, "cy": 7, "r": 6},
   "legend": false,
+  "round_floors": [{"cx": 10, "cy": 7, "r": 6, "style": "stone"}],
+  "round_water": [{"cx": 10, "cy": 7, "r": 2}],
+  "round_platforms": [{"cx": 10, "cy": 7, "inner": 2.2, "outer": 3.4, "height": 10}],
+  "round_difficult": [{"cx": 10, "cy": 7, "inner": 3.4, "outer": 4.2}],
+  "round_walls": [
+    {"cx": 10, "cy": 7, "r": 6, "style": "stone"},
+    {"cx": 10, "cy": 7, "r": 2.2, "style": "rail", "width": 3}
+  ],
   "floors": [{"x": 2, "y": 2, "w": 8, "h": 6, "style": "wood"}],
   "water": [{"x": 0, "y": 10, "w": 20, "h": 4}],
   "difficult": [{"x": 2, "y": 9, "w": 4, "h": 2}],
-  "platforms": [{"x": 8, "y": 5, "w": 5, "h": 5, "height": 5}],
+  "platforms": [{"x": 8, "y": 5, "w": 5, "h": 5, "height": 5, "style": "wood"}],
   "elevation": [{"x": 12, "y": 2, "w": 4, "h": 3, "height": 5}],
   "walls": [{"x1": 0, "y1": 0, "x2": 20, "y2": 0, "style": "stone"}],
   "doors": [{"x": 10, "y": 5, "orientation": "v", "type": "door"}],
@@ -285,6 +361,8 @@ Jeśli twoja mapa nie daje łotrowi żadnej osłony/zasłony, wojownikowi żadne
     {"type": "crate", "x": 3, "y": 4, "size": 1},
     {"type": "table", "x": 5, "y": 4, "size": 1.6},
     {"type": "pillar", "x": 14, "y": 5, "size": 1},
+    {"type": "cage", "x": 7, "y": 3, "size": 2, "h": 1.5},
+    {"type": "valve", "x": 15, "y": 6, "size": 0.8},
     {"type": "chains", "x1": 10, "y1": 6, "x2": 10, "y2": 9}
   ],
   "hazards": [{"type": "fire", "x": 8, "y": 3, "size": 1}],
@@ -295,14 +373,22 @@ Jeśli twoja mapa nie daje łotrowi żadnej osłony/zasłony, wojownikowi żadne
 ```
 
 - Współrzędne w kratkach, origin lewy górny.
+- Przykład 20×14 przy 1 calu to plansza A3; na A4 projektuj do ok. 11×7 kratek.
+- `inches_per_square: 1.0` + `grid_style: "battle"` + `scale_label: "5 ft (1 in)"` to standard planszy bitewnej.
+- `print: true` włącza tryb drukowy i „mapowy”: jasne tekstury posadzek (kamień/drewno/woda), cienie pod meblami, ciemne obrysy i mocną siatkę. Tryb `battle` włącza go domyślnie.
+- W trybie battle `cover` i `hazards` są snapowane do pełnych kratek, a ich footprint ma minimum 1 × 1 kratki. Beczka, filar, skrzynia i klatka zajmują całe pole 5 × 5 stóp; stół/pomost 2 × 1, łódź 2 × 1, schody 1 × 1.
+- `grid_clip` przycina siatkę do prostokąta lub koła/listy kół — używaj na planach okrągłych wież i studni.
+- `round_floors`, `round_water`, `round_platforms`, `round_difficult`, `round_walls` rysują okrągłe pomieszczenia, szyby, pierścienie galerii i łuki. `inner` + opcjonalne `start`/`end` (stopnie, 0 = wschód, zgodnie z ruchem wskazówek zegara) dają pierścień lub wycinek.
+- `platforms[].style` pozwala zrobić pomost/drewnianą platformę; `height: 0` oznacza ten sam poziom (np. pomost nad wodą).
 - `dm_only` lub `visibility: "dm"` ukrywa element w wersji gracza.
-- `player_visible: true` pokazuje etykietę/światło w wersji gracza.
-- `secret: true` lub `type: "secret"` w drzwiach ukrywa je w wersji gracza.
+- `player_visible: true` pokazuje etykietę/światło/notatkę w wersji gracza; `player_only: true` ukrywa ją w wersji DM.
+- `secret: true` lub `type: "secret"` w drzwiach ukrywa je w wersji gracza. Oznaczaj `secret: true` także podłogi i ściany ukrytych nisz — inaczej gracze zobaczą samą niszę bez drzwi.
 - `type: "trap"` w hazardach jest domyślnie ukryty w wersji gracza.
 - `labels` są domyślnie DM-only; `dm_only: false` pokazuje je graczom.
 - `notes` są domyślnie DM-only.
+- Numery lokacji (`kind: "number"`) mają domyślnie promień 0.38 kratki i czcionkę 44 px (1 cyfra), 34 px (2 cyfry), 26 px (3+). Nie zmniejszaj ich bez powodu: numer ma wypełniać większość koła, nie pływać w środku. Nadpisanie: `"size": 30, "radius": 0.3`.
 
-Dostępne typy `cover`: `crate`, `crate_stack`, `barrel`, `table`, `bench`, `pillar`, `tree`, `bush`, `rock`, `cart`, `altar`, `statue`, `fountain`, `brazier`, `curtain`, `chest`, `hatch`, `stairs`, `bell`, `winch`, `shelf`, `fireplace`, `rowboat`, `mast`, `bed`, `low_wall`, `chains`.
+Dostępne typy `cover`: `crate`, `crate_stack`, `barrel`, `table`, `bench`, `pillar`, `tree`, `bush`, `rock`, `cart`, `altar`, `statue`, `fountain`, `brazier`, `curtain`, `chest`, `cage`, `sacks`, `hatch`, `grate`, `stairs`, `bell`, `winch`, `valve`, `shelf`, `fireplace`, `rowboat`, `mast`, `bed`, `low_wall`, `chains`.
 
 Dostępne typy `hazards`: `pit`, `fire`, `spikes`, `acid`, `grease`, `ice`, `trap`, `ritual`.
 
@@ -326,18 +412,25 @@ Dostępne typy `doors`: `door`, `double`, `secret`, `locked`, `portcullis`, `arc
 - [ ] Caster ma linię widzenia i osłonę.
 - [ ] Łucznik ma długą linię i osłonę.
 - [ ] Boss ma ruch, fazy i lair action.
-- [ ] Wersja gracza nie zdradza sekretów.
+- [ ] Wersja gracza nie zdradza sekretów (także ukrytych nisz — oznacz `secret: true` podłogi i ściany).
 - [ ] Legenda i skala są czytelne.
+- [ ] Numery lokacji są duże i wypełniają większość koła (44/34/26 px wg liczby cyfr), nie pływają w środku.
+- [ ] Jeśli źródłem jest studnia, wieża lub cysterna — plan jest okrągły, a nie prostokątny.
+- [ ] Jeśli przygoda ma walki, istnieje osobna plansza bitewna 1 cal = 1 kratka dla każdego większego starcia.
+- [ ] Plansza bitewna ma 2+ trasy, 3+ osłony, wyniesienie, hazard, interakcję i cel inny niż „zabij wszystkich”.
+- [ ] Strona gracza planszy bitewnej jest czysta; rozstawienie wrogów i taktyka są w briefingu DM.
 
 ## Skala i druk
 
 - 1 kratka = 5 stóp.
-- Domyślnie 0.5 cala na kratkę (mapa 20×14 = 10×7 cala).
+- Mapy taktyczne: domyślnie 0.5 cala na kratkę (mapa 20×14 = 10×7 cala).
 - A4 poziomo pomieści mapę ~20×14 kratek przy 0.5 cala.
-- Do figurek 1 cala: drukuj w 200% lub na A3; albo użyj VTT.
+- Do figurek 1 cala: drukuj mapę taktyczną w 200% lub na A3; albo użyj VTT.
+- Mapy bitewne: **1 cal na kratkę**, A4 poziomo mieści do ok. 11×7 kratek; większe plansze — A3.
+- Pakiet map bitewnych zawiera próbę skali 1 cala; strona gracza jest czysta, strona DM jest referencyjna i może być pomniejszona.
 - Wersja gracza nie ma numerów, pułapek, sekretnych drzwi ani zasięgu światła.
 - Wersja DM ma numerację, sekrety, światło, notatki.
-- Nie umieszczaj w mapie tekstu, który gracze mają przeczytać — to rola read-aloud.
+- Nie umieszczaj w mapie tekstu, który gracze mają przeczytać — to rola read-aloud; wyjątkiem są krótkie oznaczenia terenu („+10 ft”, „woda”).
 
 ## Anty-wzorce
 
@@ -353,3 +446,7 @@ Dostępne typy `doors`: `door`, `double`, `secret`, `locked`, `portcullis`, `arc
 - **Za dużo features.** Gracze nie pamiętają, co jest na mapie.
 - **Sekret, którego nie da się odkryć.** Zawsze dawaj trzy wskazówki.
 - **Wersja gracza z numerami i sekretami.** To psuje całą robotę.
+- **Plansza bitewna z numerami, pułapkami i notatkami DM.** To nie jest mapa taktyczna do książki; numeracja i sekrety idą na osobną stronę DM.
+- **Siatka 0.5 cala udająca 1 cal.** Zawsze sprawdź skalę linijką albo odległością 72 pt w PDF.
+- **Małe numerki w dużym kole.** Marker ma wypełniać większość koła; 18 px w kole o średnicy 60 px to błąd.
+- **Pusty pokój bossa.** Boss bez osłon, tras i interakcji przegrywa z akcją drużyny, zanim walka się zacznie.

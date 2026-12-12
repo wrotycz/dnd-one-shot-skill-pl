@@ -99,6 +99,7 @@ Scena 3 — cel, konflikt, wybór:
 Finał — cel, konflikt, wybór:
 Spotkania (2–3) — typ, mapa, trudność:
 Mapy (2–3) — motyw, kluczowe elementy:
+Mapy bitewne (1 na większe starcie) — 1 cal = 1 kratka, przeszkody, okazje archetypów:
 Pregens (5) — rola, osobisty haczyk:
 Tabele (6) — tematy:
 Zakończenia (2–3):
@@ -117,11 +118,12 @@ Po akceptacji:
 
 1. Utwórz folder przez `new_adventure.py`.
 2. Wypełnij `przygoda.html` w całości; nie zostawiaj placeholderów `{{...}}`.
-3. Zrób mapy: JSON → SVG DM i gracz.
+3. Zrób mapy taktyczne: JSON → SVG DM i gracz.
 4. Zrób `mapy.json`.
-5. Zrób `karty/pregens.json`.
-6. Uruchom `build_adventure.py`.
-7. Zrób QA i popraw.
+5. Zrób plansze bitewne dla większych starć: JSON (1 cal/kratka) → SVG DM i gracz; opisz w `mapy-bitewne.json` z briefingiem DM.
+6. Zrób `karty/pregens.json`.
+7. Uruchom `build_adventure.py`.
+8. Zrób QA i popraw.
 
 Jeśli w trakcie pojawi się **nowa** decyzja strukturalna (np. „czy finał ma być walką, czy negocjacją?”), możesz zapytać, ale tylko jeśli naprawdę zmienia kształt przygody. Drobne decyzje podejmuj sam.
 
@@ -132,6 +134,8 @@ Zanim odpowiesz użytkownikowi:
 - PDF ma co najmniej: okładkę, stronę tytułową, streszczenie, zaczepki, obsadę, 3 części, zakończenie, dodatki, pregeny, ściągę DM.
 - Nie ma pustych stron ani tabel urwanych w połowie.
 - Mapy są w dwóch wersjach; wersja gracza nie pokazuje numerów, sekretów, pułapek ani zasięgu światła.
+- Mapy bitewne mają czyste strony graczy z siatką dokładnie 1 cal = 1 kratka, próbę skali i briefing DM; strona DM może być pomniejszona.
+- Numery lokacji są duże i czytelne, nie mniejsze niż 44/34/26 px zależnie od liczby cyfr.
 - Karty mają wypełnione AC, HP, saves, skills, ataki, cechy, ekwipunek, zaklęcia (u casterów).
 - Polskie znaki działają w PDF i na kartach.
 - TOC / zakładki działają; numery stron są spójne.

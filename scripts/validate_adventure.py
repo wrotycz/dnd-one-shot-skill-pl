@@ -61,6 +61,23 @@ def main() -> int:
             if not path.is_file():
                 errors.append(f"Mapa {index}: brak pliku {path}")
 
+    battle_manifest_path = root / config.get("battle_map_manifest", "mapy-bitewne.json")
+    battle_maps = load(battle_manifest_path, {"maps": []})
+    if battle_manifest_path.is_file():
+        if not battle_maps.get("maps"):
+            warnings.append("mapy-bitewne.json istnieje, ale nie ma map")
+        for index, item in enumerate(battle_maps.get("maps", []), start=1):
+            if not item.get("dm") and not item.get("player"):
+                errors.append(f"Mapa bitewna {index}: brak klucza dm i player")
+            for key in ("dm", "player"):
+                if not item.get(key):
+                    continue
+                path = root / item[key]
+                if not path.is_file():
+                    errors.append(f"Mapa bitewna {index}: brak pliku {path}")
+        if not battle_maps.get("briefing"):
+            warnings.append("Mapy bitewne bez briefingu DM (klucz briefing)")
+
     pregens_path = root / config.get("pregens", "karty/pregens.json")
     pregens = load(pregens_path, {"characters": []})
     characters = pregens.get("characters", []) if isinstance(pregens, dict) else pregens
@@ -72,13 +89,16 @@ def main() -> int:
         if missing:
             errors.append(f"Pregen {index} ({character.get('name', '?')}): brak {', '.join(sorted(missing))}")
 
-    for pdf in [root / config.get("output", "przygoda.pdf"),
-                root / config.get("map_output", "mapy.pdf")]:
+    pdfs = [root / config.get("output", "przygoda.pdf"),
+            root / config.get("map_output", "mapy.pdf")]
+    if battle_manifest_path.is_file() and battle_maps.get("maps"):
+        pdfs.append(root / config.get("battle_map_output", "mapy-bitewne.pdf"))
+    for pdf in pdfs:
         if not pdf.is_file():
             warnings.append(f"Brak PDF (jeszcze nie zbudowano?): {pdf}")
 
     print(f"Przygoda: {root.name}")
-    print(f"HTML: {html_path.name} · mapy: {len(maps.get('maps', []))} · pregeny: {len(characters)}")
+    print(f"HTML: {html_path.name} · mapy: {len(maps.get('maps', []))} · bitewne: {len(battle_maps.get('maps', []))} · pregeny: {len(characters)}")
     for item in warnings:
         print(f"UWAGA: {item}")
     for item in errors:
